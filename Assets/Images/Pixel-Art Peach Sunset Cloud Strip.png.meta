@@ -1,0 +1,2914 @@
+fileFormatVersion: 2
+guid: 8930e9f297c7cc2debc8042b91ad7ffc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6636402370387900005
+    second: Pixel-Art Peach Sunset Cloud Strip_0
+  - first:
+      213: -7378564308728885279
+    second: Pixel-Art Peach Sunset Cloud Strip_1
+  - first:
+      213: 413670494978192017
+    second: Pixel-Art Peach Sunset Cloud Strip_2
+  - first:
+      213: -2686976093479548795
+    second: Pixel-Art Peach Sunset Cloud Strip_3
+  - first:
+      213: -8648305336256918677
+    second: Pixel-Art Peach Sunset Cloud Strip_4
+  - first:
+      213: -32257704906489094
+    second: Pixel-Art Peach Sunset Cloud Strip_5
+  - first:
+      213: -214436204875870457
+    second: Pixel-Art Peach Sunset Cloud Strip_6
+  - first:
+      213: -7720878768467158809
+    second: Pixel-Art Peach Sunset Cloud Strip_7
+  - first:
+      213: -7769175604440621948
+    second: Pixel-Art Peach Sunset Cloud Strip_8
+  - first:
+      213: 6447963532648813715
+    second: Pixel-Art Peach Sunset Cloud Strip_9
+  - first:
+      213: -8390562899439325327
+    second: Pixel-Art Peach Sunset Cloud Strip_10
+  - first:
+      213: 6186839950525883198
+    second: Pixel-Art Peach Sunset Cloud Strip_11
+  - first:
+      213: 1654061607701334275
+    second: Pixel-Art Peach Sunset Cloud Strip_12
+  - first:
+      213: 2734280592898966860
+    second: Pixel-Art Peach Sunset Cloud Strip_13
+  - first:
+      213: -2896833281629766150
+    second: Pixel-Art Peach Sunset Cloud Strip_14
+  - first:
+      213: -1036399848786109188
+    second: Pixel-Art Peach Sunset Cloud Strip_15
+  - first:
+      213: -4496793159532525196
+    second: Pixel-Art Peach Sunset Cloud Strip_16
+  - first:
+      213: 2855808275175188281
+    second: Pixel-Art Peach Sunset Cloud Strip_17
+  - first:
+      213: -6701690620582294865
+    second: Pixel-Art Peach Sunset Cloud Strip_18
+  - first:
+      213: -5889947942354529217
+    second: Pixel-Art Peach Sunset Cloud Strip_19
+  - first:
+      213: -658876682983261538
+    second: Pixel-Art Peach Sunset Cloud Strip_20
+  - first:
+      213: -3198839957484792110
+    second: Pixel-Art Peach Sunset Cloud Strip_21
+  - first:
+      213: -8425193136443941153
+    second: Pixel-Art Peach Sunset Cloud Strip_22
+  - first:
+      213: 6255376321250530800
+    second: Pixel-Art Peach Sunset Cloud Strip_23
+  - first:
+      213: 7157033534078567256
+    second: Pixel-Art Peach Sunset Cloud Strip_24
+  - first:
+      213: 1813616548286174567
+    second: Pixel-Art Peach Sunset Cloud Strip_25
+  - first:
+      213: 826986875148936200
+    second: Pixel-Art Peach Sunset Cloud Strip_26
+  - first:
+      213: -9021338700686825882
+    second: Pixel-Art Peach Sunset Cloud Strip_27
+  - first:
+      213: 1262233163973424546
+    second: Pixel-Art Peach Sunset Cloud Strip_28
+  - first:
+      213: 7418910560707582663
+    second: Pixel-Art Peach Sunset Cloud Strip_29
+  - first:
+      213: 3058124390006573230
+    second: Pixel-Art Peach Sunset Cloud Strip_30
+  - first:
+      213: -2009917674889982866
+    second: Pixel-Art Peach Sunset Cloud Strip_31
+  - first:
+      213: 6317969036115783175
+    second: Pixel-Art Peach Sunset Cloud Strip_32
+  - first:
+      213: -1539669380931447261
+    second: Pixel-Art Peach Sunset Cloud Strip_33
+  - first:
+      213: -466721123990231545
+    second: Pixel-Art Peach Sunset Cloud Strip_34
+  - first:
+      213: -5296948638786026547
+    second: Pixel-Art Peach Sunset Cloud Strip_35
+  - first:
+      213: -5843455174177506517
+    second: Pixel-Art Peach Sunset Cloud Strip_36
+  - first:
+      213: 7370646673261284746
+    second: Pixel-Art Peach Sunset Cloud Strip_37
+  - first:
+      213: 8213663503967065581
+    second: Pixel-Art Peach Sunset Cloud Strip_38
+  - first:
+      213: -7210245472126487839
+    second: Pixel-Art Peach Sunset Cloud Strip_39
+  - first:
+      213: -3796780200521262702
+    second: Pixel-Art Peach Sunset Cloud Strip_40
+  - first:
+      213: -7062766854058387449
+    second: Pixel-Art Peach Sunset Cloud Strip_41
+  - first:
+      213: 6298013954920587567
+    second: Pixel-Art Peach Sunset Cloud Strip_42
+  - first:
+      213: 8827313111000941546
+    second: Pixel-Art Peach Sunset Cloud Strip_43
+  - first:
+      213: 9047144445087912802
+    second: Pixel-Art Peach Sunset Cloud Strip_44
+  - first:
+      213: -7177237547914440834
+    second: Pixel-Art Peach Sunset Cloud Strip_45
+  - first:
+      213: -5445854635435895593
+    second: Pixel-Art Peach Sunset Cloud Strip_46
+  - first:
+      213: 4430920714935562346
+    second: Pixel-Art Peach Sunset Cloud Strip_47
+  - first:
+      213: -7437942175712231017
+    second: Pixel-Art Peach Sunset Cloud Strip_48
+  - first:
+      213: -5784685301377553238
+    second: Pixel-Art Peach Sunset Cloud Strip_49
+  - first:
+      213: -1386739612575184226
+    second: Pixel-Art Peach Sunset Cloud Strip_50
+  - first:
+      213: 4292834446188856820
+    second: Pixel-Art Peach Sunset Cloud Strip_51
+  - first:
+      213: -713216093062191853
+    second: Pixel-Art Peach Sunset Cloud Strip_52
+  - first:
+      213: 5387003653144616142
+    second: Pixel-Art Peach Sunset Cloud Strip_53
+  - first:
+      213: 3237354186388759368
+    second: Pixel-Art Peach Sunset Cloud Strip_54
+  - first:
+      213: 5748724991035574015
+    second: Pixel-Art Peach Sunset Cloud Strip_55
+  - first:
+      213: -4150775033558353234
+    second: Pixel-Art Peach Sunset Cloud Strip_56
+  - first:
+      213: 6659905000614669021
+    second: Pixel-Art Peach Sunset Cloud Strip_57
+  - first:
+      213: 2096991260775072397
+    second: Pixel-Art Peach Sunset Cloud Strip_58
+  - first:
+      213: 7397870797419719921
+    second: Pixel-Art Peach Sunset Cloud Strip_59
+  - first:
+      213: -6730510850687570925
+    second: Pixel-Art Peach Sunset Cloud Strip_60
+  - first:
+      213: 7953177204849721234
+    second: Pixel-Art Peach Sunset Cloud Strip_61
+  - first:
+      213: -5519639563197856180
+    second: Pixel-Art Peach Sunset Cloud Strip_62
+  - first:
+      213: 6770866455978655199
+    second: Pixel-Art Peach Sunset Cloud Strip_63
+  - first:
+      213: 4927903873645631409
+    second: Pixel-Art Peach Sunset Cloud Strip_64
+  - first:
+      213: 3288552807936655642
+    second: Pixel-Art Peach Sunset Cloud Strip_65
+  - first:
+      213: 2024090202008656866
+    second: Pixel-Art Peach Sunset Cloud Strip_66
+  - first:
+      213: 4957699319061719646
+    second: Pixel-Art Peach Sunset Cloud Strip_67
+  - first:
+      213: 2774884909702286581
+    second: Pixel-Art Peach Sunset Cloud Strip_68
+  - first:
+      213: -5499443410509723189
+    second: Pixel-Art Peach Sunset Cloud Strip_69
+  - first:
+      213: 3659577704132922745
+    second: Pixel-Art Peach Sunset Cloud Strip_70
+  - first:
+      213: 6044585558068689466
+    second: Pixel-Art Peach Sunset Cloud Strip_71
+  - first:
+      213: -6665991244258773961
+    second: Pixel-Art Peach Sunset Cloud Strip_72
+  - first:
+      213: 6306063160442827126
+    second: Pixel-Art Peach Sunset Cloud Strip_73
+  - first:
+      213: 2439142358009001849
+    second: Pixel-Art Peach Sunset Cloud Strip_74
+  - first:
+      213: 5405600860219905300
+    second: Pixel-Art Peach Sunset Cloud Strip_75
+  - first:
+      213: -5472172758472603539
+    second: Pixel-Art Peach Sunset Cloud Strip_76
+  - first:
+      213: 2679688498853120319
+    second: Pixel-Art Peach Sunset Cloud Strip_77
+  - first:
+      213: 6778740685915508708
+    second: Pixel-Art Peach Sunset Cloud Strip_78
+  - first:
+      213: -8034205730914514726
+    second: Pixel-Art Peach Sunset Cloud Strip_79
+  - first:
+      213: 2881199594144633150
+    second: Pixel-Art Peach Sunset Cloud Strip_80
+  - first:
+      213: 153088295706154896
+    second: Pixel-Art Peach Sunset Cloud Strip_81
+  - first:
+      213: -101841005903573151
+    second: Pixel-Art Peach Sunset Cloud Strip_82
+  - first:
+      213: 8462761928743022118
+    second: Pixel-Art Peach Sunset Cloud Strip_83
+  - first:
+      213: -6170600794956007166
+    second: Pixel-Art Peach Sunset Cloud Strip_84
+  - first:
+      213: -5019564546517155962
+    second: Pixel-Art Peach Sunset Cloud Strip_85
+  - first:
+      213: -2767679707931248020
+    second: Pixel-Art Peach Sunset Cloud Strip_86
+  - first:
+      213: -3924513983631231369
+    second: Pixel-Art Peach Sunset Cloud Strip_87
+  - first:
+      213: -6462222291714777297
+    second: Pixel-Art Peach Sunset Cloud Strip_88
+  - first:
+      213: -1251871212198008794
+    second: Pixel-Art Peach Sunset Cloud Strip_89
+  - first:
+      213: 8272228968966709765
+    second: Pixel-Art Peach Sunset Cloud Strip_90
+  - first:
+      213: 5423044817638796825
+    second: Pixel-Art Peach Sunset Cloud Strip_91
+  - first:
+      213: 8111652944031177185
+    second: Pixel-Art Peach Sunset Cloud Strip_92
+  - first:
+      213: -331616836201337854
+    second: Pixel-Art Peach Sunset Cloud Strip_93
+  - first:
+      213: -8229735746014857616
+    second: Pixel-Art Peach Sunset Cloud Strip_94
+  - first:
+      213: -7271056355529894287
+    second: Pixel-Art Peach Sunset Cloud Strip_95
+  - first:
+      213: -794967089760259314
+    second: Pixel-Art Peach Sunset Cloud Strip_96
+  - first:
+      213: -177433330141782203
+    second: Pixel-Art Peach Sunset Cloud Strip_97
+  - first:
+      213: -1017271286118452415
+    second: Pixel-Art Peach Sunset Cloud Strip_98
+  - first:
+      213: -9056057650447232378
+    second: Pixel-Art Peach Sunset Cloud Strip_99
+  - first:
+      213: 3030393423564162842
+    second: Pixel-Art Peach Sunset Cloud Strip_100
+  - first:
+      213: -270851205516560243
+    second: Pixel-Art Peach Sunset Cloud Strip_101
+  - first:
+      213: -4250931970969476742
+    second: Pixel-Art Peach Sunset Cloud Strip_102
+  - first:
+      213: -3334061281442798028
+    second: Pixel-Art Peach Sunset Cloud Strip_103
+  - first:
+      213: 8234295354797042666
+    second: Pixel-Art Peach Sunset Cloud Strip_104
+  - first:
+      213: 5372673941377566386
+    second: Pixel-Art Peach Sunset Cloud Strip_105
+  - first:
+      213: 7454313149390911230
+    second: Pixel-Art Peach Sunset Cloud Strip_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 498
+        width: 180
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566f7817bcc391c50800000000000000
+      internalID: 6636402370387900005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_1
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 548
+        width: 162
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efc6d1cad21a9990800000000000000
+      internalID: -7378564308728885279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_2
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 520
+        width: 128
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1923c3b9f17adb500800000000000000
+      internalID: 413670494978192017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_3
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 648
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5884f2caa71f5bad0800000000000000
+      internalID: -2686976093479548795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_4
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 494
+        width: 176
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b8a4b0e1c0bf780800000000000000
+      internalID: -8648305336256918677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_5
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 449
+        width: 114
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af287cdc9c56d8ff0800000000000000
+      internalID: -32257704906489094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_6
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 478
+        width: 166
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f0465686b260df0800000000000000
+      internalID: -214436204875870457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_7
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 484
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8d8a3caade9d490800000000000000
+      internalID: -7720878768467158809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_8
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 476
+        width: 108
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c9fab53f75e2490800000000000000
+      internalID: -7769175604440621948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_9
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 478
+        width: 98
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39494309ba4cb7950800000000000000
+      internalID: 6447963532648813715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_10
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 600
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fe8518f7bbe8b80800000000000000
+      internalID: -8390562899439325327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_11
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 516
+        width: 160
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e336a4dd7221cd550800000000000000
+      internalID: 6186839950525883198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_12
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 556
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30946a3c44864f610800000000000000
+      internalID: 1654061607701334275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_13
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 500
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45ccff56bd12f520800000000000000
+      internalID: 2734280592898966860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_14
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 506
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdbdea7a716cc7d0800000000000000
+      internalID: -2896833281629766150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_15
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 556
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcd5df14d7fd91f0800000000000000
+      internalID: -1036399848786109188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_16
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 496
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47948a9427e2891c0800000000000000
+      internalID: -4496793159532525196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_17
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 552
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937207cde7ed1a720800000000000000
+      internalID: 2855808275175188281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_18
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 556
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa00ad33efcef2a0800000000000000
+      internalID: -6701690620582294865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_19
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 548
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f345a6e7d83b24ea0800000000000000
+      internalID: -5889947942354529217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_20
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 545
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9abeffc5233bd6f0800000000000000
+      internalID: -658876682983261538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_21
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 470
+        width: 148
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d61bc0c1007b93d0800000000000000
+      internalID: -3198839957484792110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_22
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 570
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde13322b73b31b80800000000000000
+      internalID: -8425193136443941153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_23
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 490
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5178c2f9f8fc650800000000000000
+      internalID: 6255376321250530800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_24
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 514
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853cf446414e25360800000000000000
+      internalID: 7157033534078567256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_25
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 522
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7651e5744a24b2910800000000000000
+      internalID: 1813616548286174567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_26
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 522
+        width: 74
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804a92f6e2c0a7b00800000000000000
+      internalID: 826986875148936200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_27
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 490
+        width: 60
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666e313bf34cdc280800000000000000
+      internalID: -9021338700686825882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_28
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 556
+        width: 12
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a57a52006a548110800000000000000
+      internalID: 1262233163973424546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_29
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 401
+        width: 227
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca9e5f09d345f660800000000000000
+      internalID: 7418910560707582663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_30
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 484
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8cc491ee3a07a20800000000000000
+      internalID: 3058124390006573230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_31
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 490
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c476016865b14e0800000000000000
+      internalID: -2009917674889982866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_32
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 485
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e29934d5feda750800000000000000
+      internalID: 6317969036115783175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_33
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 311
+        width: 302
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32619060bdef1aae0800000000000000
+      internalID: -1539669380931447261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_34
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 496
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706246b4c9fd589f0800000000000000
+      internalID: -466721123990231545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_35
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 492
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc38ba707457d76b0800000000000000
+      internalID: -5296948638786026547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_36
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 474
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b3b32aa70e7eea0800000000000000
+      internalID: -5843455174177506517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_37
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 473
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d47a4191cc94660800000000000000
+      internalID: 7370646673261284746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_38
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 476
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de51c82607bccf170800000000000000
+      internalID: 8213663503967065581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_39
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 443
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e23882d1ff00fb90800000000000000
+      internalID: -7210245472126487839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_40
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 481
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29991b916802f4bc0800000000000000
+      internalID: -3796780200521262702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_41
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 478
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708527467f20cfd90800000000000000
+      internalID: -7062766854058387449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_42
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 369
+        width: 194
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21ae7dd25a076750800000000000000
+      internalID: 6298013954920587567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_43
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 17
+        width: 786
+        height: 463
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae30c5e518ae08a70800000000000000
+      internalID: 8827313111000941546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_44
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 449
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2631d1160f9ed8d70800000000000000
+      internalID: 9047144445087912802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_45
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 453
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fc6ff0a74556c90800000000000000
+      internalID: -7177237547914440834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_46
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 455
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4dd6cff007c64b0800000000000000
+      internalID: -5445854635435895593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_47
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 453
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6077a90aeacd7d30800000000000000
+      internalID: 4430920714935562346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_48
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 455
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791c6c4cffe17c890800000000000000
+      internalID: -7437942175712231017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_49
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 449
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaca7f1fd5ba8bfa0800000000000000
+      internalID: -5784685301377553238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_50
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 47
+        width: 516
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a4e7c6baf41cce0800000000000000
+      internalID: -1386739612575184226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_51
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 429
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5c5a43f26339b30800000000000000
+      internalID: 4292834446188856820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_52
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 455
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315afecfdb52a16f0800000000000000
+      internalID: -713216093062191853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_53
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 23
+        width: 588
+        height: 429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc9a6de74b72ca40800000000000000
+      internalID: 5387003653144616142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_54
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 447
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84363d3fa746dec20800000000000000
+      internalID: 3237354186388759368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_55
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 433
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6061adbe297cf40800000000000000
+      internalID: 5748724991035574015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_56
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 413
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaab136491c7566c0800000000000000
+      internalID: -4150775033558353234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_57
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 407
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda2c77ff4cbc6c50800000000000000
+      internalID: 6659905000614669021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_58
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 385
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82c89bf0720a1d10800000000000000
+      internalID: 2096991260775072397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_59
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 367
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc207e6b448aa660800000000000000
+      internalID: 7397870797419719921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_60
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 321
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31cead38a0c6892a0800000000000000
+      internalID: -6730510850687570925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_61
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 339
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f3dc2b78c5f5e60800000000000000
+      internalID: 7953177204849721234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_62
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 337
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c464663cf0d4663b0800000000000000
+      internalID: -5519639563197856180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_63
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 353
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd373a0b23f6fd50800000000000000
+      internalID: 6770866455978655199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_64
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 297
+        width: 236
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b75be3c67e636440800000000000000
+      internalID: 4927903873645631409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_65
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 297
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a118d26fa5943ad20800000000000000
+      internalID: 3288552807936655642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_66
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 337
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb131c8053071c10800000000000000
+      internalID: 2024090202008656866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_67
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 323
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5aaedf73494dc440800000000000000
+      internalID: 4957699319061719646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_68
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 326
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc85679f1f528620800000000000000
+      internalID: 2774884909702286581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_69
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 316
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9843efa5d0ea3b0800000000000000
+      internalID: -5499443410509723189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_70
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 321
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d48ca588e69c230800000000000000
+      internalID: 3659577704132922745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_71
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 256
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3af32b1a8ea2e350800000000000000
+      internalID: 6044585558068689466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_72
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 112
+        width: 276
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73477120844ad73a0800000000000000
+      internalID: -6665991244258773961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_73
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 303
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6713f519803a38750800000000000000
+      internalID: 6306063160442827126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_74
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 285
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9773cbd2d0399d120800000000000000
+      internalID: 2439142358009001849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_75
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 272
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41514fe975d840b40800000000000000
+      internalID: 5405600860219905300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_76
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 224
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68cba57edfee04b0800000000000000
+      internalID: -5472172758472603539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_77
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 226
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3907dafd7a203520800000000000000
+      internalID: 2679688498853120319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_78
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 223
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef4b701dbce21e50800000000000000
+      internalID: 6778740685915508708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_79
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 225
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8ce6c6474c08090800000000000000
+      internalID: -8034205730914514726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_80
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 220
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e319dfff3c31cf720800000000000000
+      internalID: 2881199594144633150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_81
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 216
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097d5dc6ef0ef1200800000000000000
+      internalID: 153088295706154896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_82
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 214
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f8c8b0520369ef0800000000000000
+      internalID: -101841005903573151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_83
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 208
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e6d65f225c17570800000000000000
+      internalID: 8462761928743022118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_84
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 206
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20977ed254f9d5aa0800000000000000
+      internalID: -6170600794956007166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_85
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 206
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f33b5c3ace65ab0800000000000000
+      internalID: -5019564546517155962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_86
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 210
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a73bc28f93799d0800000000000000
+      internalID: -2767679707931248020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_87
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 210
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7767b9923535989c0800000000000000
+      internalID: -3924513983631231369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_88
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 210
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fdab260139156a0800000000000000
+      internalID: -6462222291714777297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_89
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 212
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6286664e3c570aee0800000000000000
+      internalID: -1251871212198008794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_90
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 143
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502e4fb4b6cdcc270800000000000000
+      internalID: 8272228968966709765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_91
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 180
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e22647786824b40800000000000000
+      internalID: 5423044817638796825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_92
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 144
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9da3e0061629070800000000000000
+      internalID: 8111652944031177185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_93
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 144
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c2ea49e3cd56bf0800000000000000
+      internalID: -331616836201337854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_94
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 146
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076337721fa1acd80800000000000000
+      internalID: -8229735746014857616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_95
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 160
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1765bc2b4c4081b90800000000000000
+      internalID: -7271056355529894287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_96
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 156
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03b6bec4a5b7f4f0800000000000000
+      internalID: -794967089760259314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_97
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 158
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f95998351a98df0800000000000000
+      internalID: -177433330141782203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_98
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 164
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14374bea72de1e1f0800000000000000
+      internalID: -1017271286118452415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_99
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 162
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68252a74c8b625280800000000000000
+      internalID: -9056057650447232378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_100
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 144
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17c83553ce1e0a20800000000000000
+      internalID: 3030393423564162842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_101
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 150
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88f23c734ebd3cf0800000000000000
+      internalID: -270851205516560243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_102
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 127
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71630215e7a105c0800000000000000
+      internalID: -4250931970969476742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_103
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 146
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436e73cdde80bb1d0800000000000000
+      internalID: -3334061281442798028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_104
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 136
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeba35e7ff7164270800000000000000
+      internalID: 8234295354797042666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_105
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 101
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6cec9eb729f8a40800000000000000
+      internalID: 5372673941377566386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Peach Sunset Cloud Strip_106
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 119
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6f7f1905a037760800000000000000
+      internalID: 7454313149390911230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel-Art Peach Sunset Cloud Strip_0: 6636402370387900005
+      Pixel-Art Peach Sunset Cloud Strip_1: -7378564308728885279
+      Pixel-Art Peach Sunset Cloud Strip_10: -8390562899439325327
+      Pixel-Art Peach Sunset Cloud Strip_100: 3030393423564162842
+      Pixel-Art Peach Sunset Cloud Strip_101: -270851205516560243
+      Pixel-Art Peach Sunset Cloud Strip_102: -4250931970969476742
+      Pixel-Art Peach Sunset Cloud Strip_103: -3334061281442798028
+      Pixel-Art Peach Sunset Cloud Strip_104: 8234295354797042666
+      Pixel-Art Peach Sunset Cloud Strip_105: 5372673941377566386
+      Pixel-Art Peach Sunset Cloud Strip_106: 7454313149390911230
+      Pixel-Art Peach Sunset Cloud Strip_11: 6186839950525883198
+      Pixel-Art Peach Sunset Cloud Strip_12: 1654061607701334275
+      Pixel-Art Peach Sunset Cloud Strip_13: 2734280592898966860
+      Pixel-Art Peach Sunset Cloud Strip_14: -2896833281629766150
+      Pixel-Art Peach Sunset Cloud Strip_15: -1036399848786109188
+      Pixel-Art Peach Sunset Cloud Strip_16: -4496793159532525196
+      Pixel-Art Peach Sunset Cloud Strip_17: 2855808275175188281
+      Pixel-Art Peach Sunset Cloud Strip_18: -6701690620582294865
+      Pixel-Art Peach Sunset Cloud Strip_19: -5889947942354529217
+      Pixel-Art Peach Sunset Cloud Strip_2: 413670494978192017
+      Pixel-Art Peach Sunset Cloud Strip_20: -658876682983261538
+      Pixel-Art Peach Sunset Cloud Strip_21: -3198839957484792110
+      Pixel-Art Peach Sunset Cloud Strip_22: -8425193136443941153
+      Pixel-Art Peach Sunset Cloud Strip_23: 6255376321250530800
+      Pixel-Art Peach Sunset Cloud Strip_24: 7157033534078567256
+      Pixel-Art Peach Sunset Cloud Strip_25: 1813616548286174567
+      Pixel-Art Peach Sunset Cloud Strip_26: 826986875148936200
+      Pixel-Art Peach Sunset Cloud Strip_27: -9021338700686825882
+      Pixel-Art Peach Sunset Cloud Strip_28: 1262233163973424546
+      Pixel-Art Peach Sunset Cloud Strip_29: 7418910560707582663
+      Pixel-Art Peach Sunset Cloud Strip_3: -2686976093479548795
+      Pixel-Art Peach Sunset Cloud Strip_30: 3058124390006573230
+      Pixel-Art Peach Sunset Cloud Strip_31: -2009917674889982866
+      Pixel-Art Peach Sunset Cloud Strip_32: 6317969036115783175
+      Pixel-Art Peach Sunset Cloud Strip_33: -1539669380931447261
+      Pixel-Art Peach Sunset Cloud Strip_34: -466721123990231545
+      Pixel-Art Peach Sunset Cloud Strip_35: -5296948638786026547
+      Pixel-Art Peach Sunset Cloud Strip_36: -5843455174177506517
+      Pixel-Art Peach Sunset Cloud Strip_37: 7370646673261284746
+      Pixel-Art Peach Sunset Cloud Strip_38: 8213663503967065581
+      Pixel-Art Peach Sunset Cloud Strip_39: -7210245472126487839
+      Pixel-Art Peach Sunset Cloud Strip_4: -8648305336256918677
+      Pixel-Art Peach Sunset Cloud Strip_40: -3796780200521262702
+      Pixel-Art Peach Sunset Cloud Strip_41: -7062766854058387449
+      Pixel-Art Peach Sunset Cloud Strip_42: 6298013954920587567
+      Pixel-Art Peach Sunset Cloud Strip_43: 8827313111000941546
+      Pixel-Art Peach Sunset Cloud Strip_44: 9047144445087912802
+      Pixel-Art Peach Sunset Cloud Strip_45: -7177237547914440834
+      Pixel-Art Peach Sunset Cloud Strip_46: -5445854635435895593
+      Pixel-Art Peach Sunset Cloud Strip_47: 4430920714935562346
+      Pixel-Art Peach Sunset Cloud Strip_48: -7437942175712231017
+      Pixel-Art Peach Sunset Cloud Strip_49: -5784685301377553238
+      Pixel-Art Peach Sunset Cloud Strip_5: -32257704906489094
+      Pixel-Art Peach Sunset Cloud Strip_50: -1386739612575184226
+      Pixel-Art Peach Sunset Cloud Strip_51: 4292834446188856820
+      Pixel-Art Peach Sunset Cloud Strip_52: -713216093062191853
+      Pixel-Art Peach Sunset Cloud Strip_53: 5387003653144616142
+      Pixel-Art Peach Sunset Cloud Strip_54: 3237354186388759368
+      Pixel-Art Peach Sunset Cloud Strip_55: 5748724991035574015
+      Pixel-Art Peach Sunset Cloud Strip_56: -4150775033558353234
+      Pixel-Art Peach Sunset Cloud Strip_57: 6659905000614669021
+      Pixel-Art Peach Sunset Cloud Strip_58: 2096991260775072397
+      Pixel-Art Peach Sunset Cloud Strip_59: 7397870797419719921
+      Pixel-Art Peach Sunset Cloud Strip_6: -214436204875870457
+      Pixel-Art Peach Sunset Cloud Strip_60: -6730510850687570925
+      Pixel-Art Peach Sunset Cloud Strip_61: 7953177204849721234
+      Pixel-Art Peach Sunset Cloud Strip_62: -5519639563197856180
+      Pixel-Art Peach Sunset Cloud Strip_63: 6770866455978655199
+      Pixel-Art Peach Sunset Cloud Strip_64: 4927903873645631409
+      Pixel-Art Peach Sunset Cloud Strip_65: 3288552807936655642
+      Pixel-Art Peach Sunset Cloud Strip_66: 2024090202008656866
+      Pixel-Art Peach Sunset Cloud Strip_67: 4957699319061719646
+      Pixel-Art Peach Sunset Cloud Strip_68: 2774884909702286581
+      Pixel-Art Peach Sunset Cloud Strip_69: -5499443410509723189
+      Pixel-Art Peach Sunset Cloud Strip_7: -7720878768467158809
+      Pixel-Art Peach Sunset Cloud Strip_70: 3659577704132922745
+      Pixel-Art Peach Sunset Cloud Strip_71: 6044585558068689466
+      Pixel-Art Peach Sunset Cloud Strip_72: -6665991244258773961
+      Pixel-Art Peach Sunset Cloud Strip_73: 6306063160442827126
+      Pixel-Art Peach Sunset Cloud Strip_74: 2439142358009001849
+      Pixel-Art Peach Sunset Cloud Strip_75: 5405600860219905300
+      Pixel-Art Peach Sunset Cloud Strip_76: -5472172758472603539
+      Pixel-Art Peach Sunset Cloud Strip_77: 2679688498853120319
+      Pixel-Art Peach Sunset Cloud Strip_78: 6778740685915508708
+      Pixel-Art Peach Sunset Cloud Strip_79: -8034205730914514726
+      Pixel-Art Peach Sunset Cloud Strip_8: -7769175604440621948
+      Pixel-Art Peach Sunset Cloud Strip_80: 2881199594144633150
+      Pixel-Art Peach Sunset Cloud Strip_81: 153088295706154896
+      Pixel-Art Peach Sunset Cloud Strip_82: -101841005903573151
+      Pixel-Art Peach Sunset Cloud Strip_83: 8462761928743022118
+      Pixel-Art Peach Sunset Cloud Strip_84: -6170600794956007166
+      Pixel-Art Peach Sunset Cloud Strip_85: -5019564546517155962
+      Pixel-Art Peach Sunset Cloud Strip_86: -2767679707931248020
+      Pixel-Art Peach Sunset Cloud Strip_87: -3924513983631231369
+      Pixel-Art Peach Sunset Cloud Strip_88: -6462222291714777297
+      Pixel-Art Peach Sunset Cloud Strip_89: -1251871212198008794
+      Pixel-Art Peach Sunset Cloud Strip_9: 6447963532648813715
+      Pixel-Art Peach Sunset Cloud Strip_90: 8272228968966709765
+      Pixel-Art Peach Sunset Cloud Strip_91: 5423044817638796825
+      Pixel-Art Peach Sunset Cloud Strip_92: 8111652944031177185
+      Pixel-Art Peach Sunset Cloud Strip_93: -331616836201337854
+      Pixel-Art Peach Sunset Cloud Strip_94: -8229735746014857616
+      Pixel-Art Peach Sunset Cloud Strip_95: -7271056355529894287
+      Pixel-Art Peach Sunset Cloud Strip_96: -794967089760259314
+      Pixel-Art Peach Sunset Cloud Strip_97: -177433330141782203
+      Pixel-Art Peach Sunset Cloud Strip_98: -1017271286118452415
+      Pixel-Art Peach Sunset Cloud Strip_99: -9056057650447232378
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

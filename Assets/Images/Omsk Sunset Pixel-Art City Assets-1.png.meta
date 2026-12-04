@@ -1,0 +1,699 @@
+fileFormatVersion: 2
+guid: a2973e551a3d99ac699f4159e77658f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8548319323384860776
+    second: Omsk Sunset Pixel-Art City Assets-1_0
+  - first:
+      213: 8217712298452655186
+    second: Omsk Sunset Pixel-Art City Assets-1_1
+  - first:
+      213: -6757942523654972928
+    second: Omsk Sunset Pixel-Art City Assets-1_2
+  - first:
+      213: -7477516147594485660
+    second: Omsk Sunset Pixel-Art City Assets-1_3
+  - first:
+      213: -1158123035719899949
+    second: Omsk Sunset Pixel-Art City Assets-1_4
+  - first:
+      213: 3626228096303134427
+    second: Omsk Sunset Pixel-Art City Assets-1_5
+  - first:
+      213: 3615402094565930679
+    second: Omsk Sunset Pixel-Art City Assets-1_6
+  - first:
+      213: -6997961211163592986
+    second: Omsk Sunset Pixel-Art City Assets-1_7
+  - first:
+      213: -3678837895256893353
+    second: Omsk Sunset Pixel-Art City Assets-1_8
+  - first:
+      213: -6634698961628150823
+    second: Omsk Sunset Pixel-Art City Assets-1_9
+  - first:
+      213: 1336600283151276131
+    second: Omsk Sunset Pixel-Art City Assets-1_10
+  - first:
+      213: 8517894564787000891
+    second: Omsk Sunset Pixel-Art City Assets-1_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 390
+        width: 598
+        height: 334
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fa907cdd44e5980800000000000000
+      internalID: -8548319323384860776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 730
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c11afcbcd2b0270800000000000000
+      internalID: 8217712298452655186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_2
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 0
+        width: 211
+        height: 132
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ad9017417f632a0800000000000000
+      internalID: -6757942523654972928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_3
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 0
+        width: 93
+        height: 152
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460226c6ea68a3890800000000000000
+      internalID: -7477516147594485660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_4
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 60
+        height: 147
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4e7b92c358defe0800000000000000
+      internalID: -1158123035719899949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_5
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 0
+        width: 97
+        height: 149
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd670b2bd33f25230800000000000000
+      internalID: 3626228096303134427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_6
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 0
+        width: 72
+        height: 132
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b63ecebc0d7c2230800000000000000
+      internalID: 3615402094565930679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_7
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 0
+        width: 303
+        height: 86
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6b1a0fa5f32ee90800000000000000
+      internalID: -6997961211163592986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_8
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 0
+        width: 99
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75897f2fc6422fcc0800000000000000
+      internalID: -3678837895256893353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_9
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 0
+        width: 106
+        height: 86
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d340805270dce3a0800000000000000
+      internalID: -6634698961628150823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_10
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 13
+        width: 124
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3681beb30ee8c8210800000000000000
+      internalID: 1336600283151276131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_11
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 14
+        width: 84
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b361c581af3a53670800000000000000
+      internalID: 8517894564787000891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_12
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 391
+        width: 524
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd6fe03c613040f1bf9c5a63b752394
+      internalID: -2049195336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_13
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 391
+        width: 450
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d369f200b9f3c3fea35eed7fec1ab6a
+      internalID: 360387619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_14
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 390
+        width: 561
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c149f6226667381822e0c8b4a052af
+      internalID: -633609671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_15
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 15
+        width: 98
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5fbbca53a96e6b9f8f8d437a588b2d3
+      internalID: -499441396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 158
+        width: 326
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee1fd1a3f74a6d2dd9e7efdc02656fca
+      internalID: -2110597240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_17
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 160
+        width: 412
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d051b974c6f32e1b8967102f7c7e4e3
+      internalID: 1236295881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_18
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 158
+        width: 202
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb49a8dcc1ece1cc5a9bad755aa9a3a1
+      internalID: -841273045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_19
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 160
+        width: 345
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13adc83827a88d9bdbb1d4b33014c65f
+      internalID: 648166245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_20
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 160
+        width: 289
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc054d01fb3c22d659ba7ee33119419a
+      internalID: -1512399908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_21
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 158
+        width: 217
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cee4fb1e39e0b06ebd580365c4c99e6
+      internalID: -107296247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Sunset Pixel-Art City Assets-1_22
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 160
+        width: 272
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1587a2df6f79b53b813d741d606264b
+      internalID: -100571567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 28b2f07623b70eac99bece4c68083c36
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Omsk Sunset Pixel-Art City Assets-1_0: -8548319323384860776
+      Omsk Sunset Pixel-Art City Assets-1_1: 8217712298452655186
+      Omsk Sunset Pixel-Art City Assets-1_10: 1336600283151276131
+      Omsk Sunset Pixel-Art City Assets-1_11: 8517894564787000891
+      Omsk Sunset Pixel-Art City Assets-1_12: -2049195336
+      Omsk Sunset Pixel-Art City Assets-1_13: 360387619
+      Omsk Sunset Pixel-Art City Assets-1_14: -633609671
+      Omsk Sunset Pixel-Art City Assets-1_15: -499441396
+      Omsk Sunset Pixel-Art City Assets-1_16: -2110597240
+      Omsk Sunset Pixel-Art City Assets-1_17: 1236295881
+      Omsk Sunset Pixel-Art City Assets-1_18: -841273045
+      Omsk Sunset Pixel-Art City Assets-1_19: 648166245
+      Omsk Sunset Pixel-Art City Assets-1_2: -6757942523654972928
+      Omsk Sunset Pixel-Art City Assets-1_20: -1512399908
+      Omsk Sunset Pixel-Art City Assets-1_21: -107296247
+      Omsk Sunset Pixel-Art City Assets-1_22: -100571567
+      Omsk Sunset Pixel-Art City Assets-1_3: -7477516147594485660
+      Omsk Sunset Pixel-Art City Assets-1_4: -1158123035719899949
+      Omsk Sunset Pixel-Art City Assets-1_5: 3626228096303134427
+      Omsk Sunset Pixel-Art City Assets-1_6: 3615402094565930679
+      Omsk Sunset Pixel-Art City Assets-1_7: -6997961211163592986
+      Omsk Sunset Pixel-Art City Assets-1_8: -3678837895256893353
+      Omsk Sunset Pixel-Art City Assets-1_9: -6634698961628150823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

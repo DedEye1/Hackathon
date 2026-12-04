@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 98724eeb7cde1c2f896c8d6a562a9d0b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6676430456503065036
+    second: Mauve Pixel-Art City Skyline_0
+  - first:
+      213: -6291891873377005005
+    second: Mauve Pixel-Art City Skyline_1
+  - first:
+      213: 2337280650259003615
+    second: Mauve Pixel-Art City Skyline_2
+  - first:
+      213: -9081940830863718173
+    second: Mauve Pixel-Art City Skyline_3
+  - first:
+      213: 9128233975287157959
+    second: Mauve Pixel-Art City Skyline_4
+  - first:
+      213: -8275369651638806664
+    second: Mauve Pixel-Art City Skyline_5
+  - first:
+      213: 1764238445882090674
+    second: Mauve Pixel-Art City Skyline_6
+  - first:
+      213: -8134778573371349073
+    second: Mauve Pixel-Art City Skyline_7
+  - first:
+      213: -3282961662543912741
+    second: Mauve Pixel-Art City Skyline_8
+  - first:
+      213: -5285611005732611669
+    second: Mauve Pixel-Art City Skyline_9
+  - first:
+      213: 953993074991219550
+    second: Mauve Pixel-Art City Skyline_10
+  - first:
+      213: -1138092235638607230
+    second: Mauve Pixel-Art City Skyline_11
+  - first:
+      213: -5119707721066905523
+    second: Mauve Pixel-Art City Skyline_12
+  - first:
+      213: 7330790217249789581
+    second: Mauve Pixel-Art City Skyline_13
+  - first:
+      213: 5063236252011198076
+    second: Mauve Pixel-Art City Skyline_14
+  - first:
+      213: 3811992963584699826
+    second: Mauve Pixel-Art City Skyline_15
+  - first:
+      213: 154335059482442924
+    second: Mauve Pixel-Art City Skyline_16
+  - first:
+      213: 6781367584258228439
+    second: Mauve Pixel-Art City Skyline_17
+  - first:
+      213: -4882900492883597595
+    second: Mauve Pixel-Art City Skyline_18
+  - first:
+      213: -8019657890954874572
+    second: Mauve Pixel-Art City Skyline_19
+  - first:
+      213: 2445969696454474727
+    second: Mauve Pixel-Art City Skyline_20
+  - first:
+      213: -7029749224813837285
+    second: Mauve Pixel-Art City Skyline_21
+  - first:
+      213: 5834614557232154880
+    second: Mauve Pixel-Art City Skyline_22
+  - first:
+      213: 7828813326779006837
+    second: Mauve Pixel-Art City Skyline_23
+  - first:
+      213: -5031055968159925714
+    second: Mauve Pixel-Art City Skyline_24
+  - first:
+      213: -337859084277255718
+    second: Mauve Pixel-Art City Skyline_25
+  - first:
+      213: -2188011090261082997
+    second: Mauve Pixel-Art City Skyline_26
+  - first:
+      213: -3014210564003704665
+    second: Mauve Pixel-Art City Skyline_27
+  - first:
+      213: 9108317635728370410
+    second: Mauve Pixel-Art City Skyline_28
+  - first:
+      213: 3412990273947528731
+    second: Mauve Pixel-Art City Skyline_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 2172
+        height: 443
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9d67f702277ac50800000000000000
+      internalID: 6676430456503065036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_1
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 405
+        width: 33
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33252325da5bea8a0800000000000000
+      internalID: -6291891873377005005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_2
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 162
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8f4133e50bf6020800000000000000
+      internalID: 2337280650259003615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_3
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 168
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e88049bee676f180800000000000000
+      internalID: -9081940830863718173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_4
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 166
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c494a3ef600eae70800000000000000
+      internalID: 9128233975287157959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_5
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 134
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8775509852bf72d80800000000000000
+      internalID: -8275369651638806664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_6
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 162
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4a3e9e485db7810800000000000000
+      internalID: 1764238445882090674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_7
+      rect:
+        serializedVersion: 2
+        x: 2116
+        y: 160
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7edb7ccf57b1f80800000000000000
+      internalID: -8134778573371349073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_8
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 152
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd028d403c39072d0800000000000000
+      internalID: -3282961662543912741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_9
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 152
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9996e6bccb5a6b0800000000000000
+      internalID: -5285611005732611669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_10
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 148
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53c801b5a34d3d00800000000000000
+      internalID: 953993074991219550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_11
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 136
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282712d342fa430f0800000000000000
+      internalID: -1138092235638607230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_12
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 150
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d408bfbf3f423f8b0800000000000000
+      internalID: -5119707721066905523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_13
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 150
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d861516ccd23cb560800000000000000
+      internalID: 7330790217249789581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_14
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 147
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76f1078b8a344640800000000000000
+      internalID: 5063236252011198076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_15
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 150
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd21c0576be6e430800000000000000
+      internalID: 3811992963584699826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_16
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 128
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacf6dc3bee442200800000000000000
+      internalID: 154335059482442924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_17
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 136
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d08f0f73e14c1e50800000000000000
+      internalID: 6781367584258228439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_18
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 128
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6e7185fd37c3cb0800000000000000
+      internalID: -4882900492883597595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_19
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 128
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431f97d53a374b090800000000000000
+      internalID: -8019657890954874572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_20
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 128
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebf988ca74d1f120800000000000000
+      internalID: 2445969696454474727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_21
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 131
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14c4e24350517e90800000000000000
+      internalID: -7029749224813837285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_22
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 130
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0094525d607b8f050800000000000000
+      internalID: 5834614557232154880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_23
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 127
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fb18bed3885ac60800000000000000
+      internalID: 7828813326779006837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_24
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 124
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2af7bca0491e2ab0800000000000000
+      internalID: -5031055968159925714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_25
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 120
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1f381f3feaf4bf0800000000000000
+      internalID: -337859084277255718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_26
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 120
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c7f58818f92a1e0800000000000000
+      internalID: -2188011090261082997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_27
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 87
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a05456467f5b26d0800000000000000
+      internalID: -3014210564003704665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_28
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 71
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeae30bb1ae376e70800000000000000
+      internalID: 9108317635728370410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mauve Pixel-Art City Skyline_29
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 57
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e618442906d5f20800000000000000
+      internalID: 3412990273947528731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mauve Pixel-Art City Skyline_0: 6676430456503065036
+      Mauve Pixel-Art City Skyline_1: -6291891873377005005
+      Mauve Pixel-Art City Skyline_10: 953993074991219550
+      Mauve Pixel-Art City Skyline_11: -1138092235638607230
+      Mauve Pixel-Art City Skyline_12: -5119707721066905523
+      Mauve Pixel-Art City Skyline_13: 7330790217249789581
+      Mauve Pixel-Art City Skyline_14: 5063236252011198076
+      Mauve Pixel-Art City Skyline_15: 3811992963584699826
+      Mauve Pixel-Art City Skyline_16: 154335059482442924
+      Mauve Pixel-Art City Skyline_17: 6781367584258228439
+      Mauve Pixel-Art City Skyline_18: -4882900492883597595
+      Mauve Pixel-Art City Skyline_19: -8019657890954874572
+      Mauve Pixel-Art City Skyline_2: 2337280650259003615
+      Mauve Pixel-Art City Skyline_20: 2445969696454474727
+      Mauve Pixel-Art City Skyline_21: -7029749224813837285
+      Mauve Pixel-Art City Skyline_22: 5834614557232154880
+      Mauve Pixel-Art City Skyline_23: 7828813326779006837
+      Mauve Pixel-Art City Skyline_24: -5031055968159925714
+      Mauve Pixel-Art City Skyline_25: -337859084277255718
+      Mauve Pixel-Art City Skyline_26: -2188011090261082997
+      Mauve Pixel-Art City Skyline_27: -3014210564003704665
+      Mauve Pixel-Art City Skyline_28: 9108317635728370410
+      Mauve Pixel-Art City Skyline_29: 3412990273947528731
+      Mauve Pixel-Art City Skyline_3: -9081940830863718173
+      Mauve Pixel-Art City Skyline_4: 9128233975287157959
+      Mauve Pixel-Art City Skyline_5: -8275369651638806664
+      Mauve Pixel-Art City Skyline_6: 1764238445882090674
+      Mauve Pixel-Art City Skyline_7: -8134778573371349073
+      Mauve Pixel-Art City Skyline_8: -3282961662543912741
+      Mauve Pixel-Art City Skyline_9: -5285611005732611669
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

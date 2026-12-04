@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 86d4129c62488480fb08e40214f6d6d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8768601475298199960
+    second: Historic European Boulevard Pixel Art_0
+  - first:
+      213: 7639649706136367083
+    second: Historic European Boulevard Pixel Art_1
+  - first:
+      213: -754122593308050398
+    second: Historic European Boulevard Pixel Art_2
+  - first:
+      213: -5947024655032386129
+    second: Historic European Boulevard Pixel Art_3
+  - first:
+      213: 2863395117311205934
+    second: Historic European Boulevard Pixel Art_4
+  - first:
+      213: 171408715202185662
+    second: Historic European Boulevard Pixel Art_5
+  - first:
+      213: -6622578031362155897
+    second: Historic European Boulevard Pixel Art_6
+  - first:
+      213: 2959998437495229728
+    second: Historic European Boulevard Pixel Art_7
+  - first:
+      213: -8149401935754542455
+    second: Historic European Boulevard Pixel Art_8
+  - first:
+      213: 2519109033327527907
+    second: Historic European Boulevard Pixel Art_9
+  - first:
+      213: 3697831741183809378
+    second: Historic European Boulevard Pixel Art_10
+  - first:
+      213: -156146383542658427
+    second: Historic European Boulevard Pixel Art_11
+  - first:
+      213: -14282118915131570
+    second: Historic European Boulevard Pixel Art_12
+  - first:
+      213: -2828393324357590583
+    second: Historic European Boulevard Pixel Art_13
+  - first:
+      213: -3350871127606950908
+    second: Historic European Boulevard Pixel Art_14
+  - first:
+      213: -5486886633757638033
+    second: Historic European Boulevard Pixel Art_15
+  - first:
+      213: 8093564313129217038
+    second: Historic European Boulevard Pixel Art_16
+  - first:
+      213: 7101871639390387813
+    second: Historic European Boulevard Pixel Art_17
+  - first:
+      213: -6298385236635661947
+    second: Historic European Boulevard Pixel Art_18
+  - first:
+      213: -7950779845706202817
+    second: Historic European Boulevard Pixel Art_19
+  - first:
+      213: -4102072401186809835
+    second: Historic European Boulevard Pixel Art_20
+  - first:
+      213: 6833799638530711583
+    second: Historic European Boulevard Pixel Art_21
+  - first:
+      213: -781098822590470026
+    second: Historic European Boulevard Pixel Art_22
+  - first:
+      213: 7627330891032725139
+    second: Historic European Boulevard Pixel Art_23
+  - first:
+      213: 6229410157428286427
+    second: Historic European Boulevard Pixel Art_24
+  - first:
+      213: 5791509426755530055
+    second: Historic European Boulevard Pixel Art_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 25
+        width: 2172
+        height: 648
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8998d10759450b970800000000000000
+      internalID: 8768601475298199960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_1
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 601
+        width: 44
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befecae5eec750a60800000000000000
+      internalID: 7639649706136367083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_2
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 669
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22cf6c43f71d885f0800000000000000
+      internalID: -754122593308050398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_3
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 661
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadfd4eb59ce77da0800000000000000
+      internalID: -5947024655032386129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_4
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 663
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e222ce230b2dcb720800000000000000
+      internalID: 2863395117311205934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_5
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 661
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9480d7157f06200800000000000000
+      internalID: 171408715202185662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_6
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 640
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a5a5f4e50e714a0800000000000000
+      internalID: -6622578031362155897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_7
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 580
+        width: 76
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d4d9a65e6041920800000000000000
+      internalID: 2959998437495229728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_8
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 607
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9824877ed1287ee80800000000000000
+      internalID: -8149401935754542455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_9
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 594
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e707f9a15ca5f220800000000000000
+      internalID: 2519109033327527907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_10
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 627
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267dc6c6066515330800000000000000
+      internalID: 3697831741183809378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_11
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 627
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a5af301b145ddf0800000000000000
+      internalID: -156146383542658427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_12
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 630
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e477c6f0d724dcff0800000000000000
+      internalID: -14282118915131570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_13
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 612
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c16498c1478fb8d0800000000000000
+      internalID: -2828393324357590583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_14
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 614
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40400ee86705f71d0800000000000000
+      internalID: -3350871127606950908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 601
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6289086da9aad3b0800000000000000
+      internalID: -5486886633757638033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_16
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 562
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c68da7cdd125070800000000000000
+      internalID: 8093564313129217038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_17
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 600
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ef842f0aaee8260800000000000000
+      internalID: 7101871639390387813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_18
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 584
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58944cf5ff3a798a0800000000000000
+      internalID: -6298385236635661947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_19
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 578
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31c859fad729a190800000000000000
+      internalID: -7950779845706202817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_20
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 562
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518935482e28217c0800000000000000
+      internalID: -4102072401186809835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_21
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 566
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10e0d0709886de50800000000000000
+      internalID: 6833799638530711583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_22
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 592
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678e40162caf825f0800000000000000
+      internalID: -781098822590470026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_23
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 584
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3968e58b809b9d960800000000000000
+      internalID: 7627330891032725139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_24
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 545
+        width: 54
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd329b9888f437650800000000000000
+      internalID: 6229410157428286427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Historic European Boulevard Pixel Art_25
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 577
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74de61f83239f5050800000000000000
+      internalID: 5791509426755530055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Historic European Boulevard Pixel Art_0: 8768601475298199960
+      Historic European Boulevard Pixel Art_1: 7639649706136367083
+      Historic European Boulevard Pixel Art_10: 3697831741183809378
+      Historic European Boulevard Pixel Art_11: -156146383542658427
+      Historic European Boulevard Pixel Art_12: -14282118915131570
+      Historic European Boulevard Pixel Art_13: -2828393324357590583
+      Historic European Boulevard Pixel Art_14: -3350871127606950908
+      Historic European Boulevard Pixel Art_15: -5486886633757638033
+      Historic European Boulevard Pixel Art_16: 8093564313129217038
+      Historic European Boulevard Pixel Art_17: 7101871639390387813
+      Historic European Boulevard Pixel Art_18: -6298385236635661947
+      Historic European Boulevard Pixel Art_19: -7950779845706202817
+      Historic European Boulevard Pixel Art_2: -754122593308050398
+      Historic European Boulevard Pixel Art_20: -4102072401186809835
+      Historic European Boulevard Pixel Art_21: 6833799638530711583
+      Historic European Boulevard Pixel Art_22: -781098822590470026
+      Historic European Boulevard Pixel Art_23: 7627330891032725139
+      Historic European Boulevard Pixel Art_24: 6229410157428286427
+      Historic European Boulevard Pixel Art_25: 5791509426755530055
+      Historic European Boulevard Pixel Art_3: -5947024655032386129
+      Historic European Boulevard Pixel Art_4: 2863395117311205934
+      Historic European Boulevard Pixel Art_5: 171408715202185662
+      Historic European Boulevard Pixel Art_6: -6622578031362155897
+      Historic European Boulevard Pixel Art_7: 2959998437495229728
+      Historic European Boulevard Pixel Art_8: -8149401935754542455
+      Historic European Boulevard Pixel Art_9: 2519109033327527907
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
