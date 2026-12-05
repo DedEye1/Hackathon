@@ -33,6 +33,7 @@ public class Movement : MonoBehaviour
     [SerializeField, Min(0.01f)] private float groundCheckDistance = 0.15f;
 
     private Rigidbody2D body;
+    private bool controlsLocked = true;
     private bool jumpRequested;
     private bool wasSliding;
     private float lastSlopeAngle;
@@ -54,8 +55,23 @@ public class Movement : MonoBehaviour
 
     private void Update()
     {
+        if (controlsLocked)
+            return;
+
         jumpRequested |= Input.GetKeyDown(KeyCode.Space)
             || (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began);
+    }
+
+    public void SetControlsLocked(bool locked)
+    {
+        controlsLocked = locked;
+        jumpRequested = false;
+    }
+
+    public void NotifyExternalLaunch()
+    {
+        jumpRequested = false;
+        wasSliding = false;
     }
 
     private void FixedUpdate()
