@@ -7,6 +7,7 @@ public class Movement : MonoBehaviour
     [SerializeField, Min(0f)] private float minimumSpeed = 4f;
     [SerializeField, Min(0f)] private float maximumSpeed = 24f;
     [SerializeField, Min(1f)] private float downhillGravityMultiplier = 3f;
+    [SerializeField, Min(0f)] private float groundAdhesionAcceleration = 25f;
 
     [Header("Visuals")]
     [SerializeField] private Transform characterVisual;
@@ -21,6 +22,7 @@ public class Movement : MonoBehaviour
 
     private Rigidbody2D body;
     private bool jumpRequested;
+    private bool wasSliding;
     private Quaternion visualRestRotation;
 
     private void Awake()
@@ -33,6 +35,7 @@ public class Movement : MonoBehaviour
     private void OnDisable()
     {
         jumpRequested = false;
+        wasSliding = false;
     }
 
     private void Update()
@@ -45,6 +48,8 @@ public class Movement : MonoBehaviour
     {
         bool shouldJump = jumpRequested;
         jumpRequested = false;
+        bool canUseAdhesion = wasSliding;
+        wasSliding = false;
 
         if (groundCheck == null)
             return;
@@ -57,8 +62,11 @@ public class Movement : MonoBehaviour
             return;
 
         Vector2 velocity = body.linearVelocity;
-        // Ignore nearby ground while the body is moving away from its surface.
-        if (Vector2.Dot(velocity, ground.normal) > 0.1f)
+        float separationSpeed = Vector2.Dot(velocity, ground.normal);
+        float adhesionStep = groundAdhesionAcceleration * Time.fixedDeltaTime;
+        float allowedSeparationSpeed = canUseAdhesion ? Mathf.Max(0.1f, adhesionStep) : 0.1f;
+        // Keep the launch velocity when the surface falls away faster than adhesion can follow.
+        if (separationSpeed > allowedSeparationSpeed)
             return;
 
         Vector2 tangent = new Vector2(ground.normal.y, -ground.normal.x);
@@ -81,6 +89,13 @@ public class Movement : MonoBehaviour
         {
             // Keep the takeoff speed away from the surface independent of its slope.
             velocity += ground.normal * jumpSpeed;
+        }
+        else
+        {
+            // Spend part of the adhesion on cancelling separation and use the rest to press down.
+            float remainingAdhesion = Mathf.Max(0f, adhesionStep - Mathf.Max(0f, separationSpeed));
+            velocity -= ground.normal * remainingAdhesion;
+            wasSliding = true;
         }
 
         body.linearVelocity = velocity;
