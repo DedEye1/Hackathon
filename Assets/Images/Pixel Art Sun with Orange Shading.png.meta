@@ -1,0 +1,1406 @@
+fileFormatVersion: 2
+guid: bbb43aa06a8d8f0e391b1e543a429d73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 75219988663666631
+    second: Pixel Art Sun with Orange Shading_0
+  - first:
+      213: 400334015006851607
+    second: Pixel Art Sun with Orange Shading_1
+  - first:
+      213: 286625527147309988
+    second: Pixel Art Sun with Orange Shading_2
+  - first:
+      213: -902939046372137495
+    second: Pixel Art Sun with Orange Shading_3
+  - first:
+      213: 5519265898834458523
+    second: Pixel Art Sun with Orange Shading_4
+  - first:
+      213: 8126645664028086105
+    second: Pixel Art Sun with Orange Shading_5
+  - first:
+      213: 2060934889927090144
+    second: Pixel Art Sun with Orange Shading_6
+  - first:
+      213: 2300861946830002253
+    second: Pixel Art Sun with Orange Shading_7
+  - first:
+      213: 2581928610281130465
+    second: Pixel Art Sun with Orange Shading_8
+  - first:
+      213: -525594257247585678
+    second: Pixel Art Sun with Orange Shading_9
+  - first:
+      213: -6086569817722579560
+    second: Pixel Art Sun with Orange Shading_10
+  - first:
+      213: 8180647115782011256
+    second: Pixel Art Sun with Orange Shading_11
+  - first:
+      213: 7702484097545361291
+    second: Pixel Art Sun with Orange Shading_12
+  - first:
+      213: -5456104283417597078
+    second: Pixel Art Sun with Orange Shading_13
+  - first:
+      213: 8620179335263106131
+    second: Pixel Art Sun with Orange Shading_14
+  - first:
+      213: -8776278093775858054
+    second: Pixel Art Sun with Orange Shading_15
+  - first:
+      213: 8342632518252000174
+    second: Pixel Art Sun with Orange Shading_16
+  - first:
+      213: -1361599181412593219
+    second: Pixel Art Sun with Orange Shading_17
+  - first:
+      213: -9139034137522564865
+    second: Pixel Art Sun with Orange Shading_18
+  - first:
+      213: 4044589856532291252
+    second: Pixel Art Sun with Orange Shading_19
+  - first:
+      213: -2158232885789734134
+    second: Pixel Art Sun with Orange Shading_20
+  - first:
+      213: -1973921040850531188
+    second: Pixel Art Sun with Orange Shading_21
+  - first:
+      213: -4420482388605082851
+    second: Pixel Art Sun with Orange Shading_22
+  - first:
+      213: -4081533286639539742
+    second: Pixel Art Sun with Orange Shading_23
+  - first:
+      213: 1469720967078977079
+    second: Pixel Art Sun with Orange Shading_24
+  - first:
+      213: 7092621645182440909
+    second: Pixel Art Sun with Orange Shading_25
+  - first:
+      213: -3568563938690167029
+    second: Pixel Art Sun with Orange Shading_26
+  - first:
+      213: -8331322870926622175
+    second: Pixel Art Sun with Orange Shading_27
+  - first:
+      213: 5494194214266276944
+    second: Pixel Art Sun with Orange Shading_28
+  - first:
+      213: 4613531390879312467
+    second: Pixel Art Sun with Orange Shading_29
+  - first:
+      213: 3159812408131633359
+    second: Pixel Art Sun with Orange Shading_30
+  - first:
+      213: 3666442349689495159
+    second: Pixel Art Sun with Orange Shading_31
+  - first:
+      213: -5274472711666596633
+    second: Pixel Art Sun with Orange Shading_32
+  - first:
+      213: -910836328675394469
+    second: Pixel Art Sun with Orange Shading_33
+  - first:
+      213: -1335984144760244488
+    second: Pixel Art Sun with Orange Shading_34
+  - first:
+      213: -5801723515548837242
+    second: Pixel Art Sun with Orange Shading_35
+  - first:
+      213: 4765023210653108141
+    second: Pixel Art Sun with Orange Shading_36
+  - first:
+      213: -4838684971526778736
+    second: Pixel Art Sun with Orange Shading_37
+  - first:
+      213: 3046407759171815936
+    second: Pixel Art Sun with Orange Shading_38
+  - first:
+      213: 3846329827827062353
+    second: Pixel Art Sun with Orange Shading_39
+  - first:
+      213: -3917484130225666077
+    second: Pixel Art Sun with Orange Shading_40
+  - first:
+      213: -7207239451342564549
+    second: Pixel Art Sun with Orange Shading_41
+  - first:
+      213: -7285102644762063531
+    second: Pixel Art Sun with Orange Shading_42
+  - first:
+      213: -2715442013331416560
+    second: Pixel Art Sun with Orange Shading_43
+  - first:
+      213: 2370342429993521335
+    second: Pixel Art Sun with Orange Shading_44
+  - first:
+      213: 8720969693010243812
+    second: Pixel Art Sun with Orange Shading_45
+  - first:
+      213: -5465071190692507069
+    second: Pixel Art Sun with Orange Shading_46
+  - first:
+      213: -2946854678832985648
+    second: Pixel Art Sun with Orange Shading_47
+  - first:
+      213: -6889991645359002739
+    second: Pixel Art Sun with Orange Shading_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_0
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 975
+        width: 83
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c78e406e2c3b0100800000000000000
+      internalID: 75219988663666631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_1
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1013
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7124df36aa54e8500800000000000000
+      internalID: 400334015006851607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1513
+        height: 1002
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abac29f56c4af300800000000000000
+      internalID: 286625527147309988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_3
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 991
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5a827a8bd1873f0800000000000000
+      internalID: -902939046372137495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_4
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 991
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9774f8b71f589c40800000000000000
+      internalID: 5519265898834458523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_5
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 991
+        width: 87
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fccd3bc25a7c070800000000000000
+      internalID: 8126645664028086105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_6
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 973
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef1053fc59e99c10800000000000000
+      internalID: 2060934889927090144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_7
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 943
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48140a00cd4eef10800000000000000
+      internalID: 2300861946830002253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_8
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 945
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e98933346ad4d320800000000000000
+      internalID: 2581928610281130465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_9
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 932
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ab5c8cec6b4b8f0800000000000000
+      internalID: -525594257247585678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_10
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 932
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8951802bff8288ba0800000000000000
+      internalID: -6086569817722579560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_11
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 929
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879b209753f778170800000000000000
+      internalID: 8180647115782011256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_12
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 888
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87594a2a78b4ea60800000000000000
+      internalID: 7702484097545361291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_13
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 927
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b2869df060844b0800000000000000
+      internalID: -5456104283417597078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_14
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 893
+        width: 65
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354358a0f6701a770800000000000000
+      internalID: 8620179335263106131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_15
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 923
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76927a8295643680800000000000000
+      internalID: -8776278093775858054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_16
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 927
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3780ef21cf6c370800000000000000
+      internalID: 8342632518252000174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_17
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 901
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1907132c0aa1de0800000000000000
+      internalID: -1361599181412593219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_18
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 901
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff09cc26fd0ab2180800000000000000
+      internalID: -9139034137522564865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_19
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 901
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be51cc9b05412830800000000000000
+      internalID: 4044589856532291252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_20
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 895
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bcfeb00aa6c02e0800000000000000
+      internalID: -2158232885789734134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_21
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 911
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c4f6985493b94e0800000000000000
+      internalID: -1973921040850531188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_22
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 897
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13e25330ba47a2c0800000000000000
+      internalID: -4420482388605082851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_23
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 908
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9eae6c91b7b57c0800000000000000
+      internalID: -4081533286639539742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_24
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 902
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e9fa1ce6f756410800000000000000
+      internalID: 1469720967078977079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_25
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 903
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc59857decd0e6260800000000000000
+      internalID: 7092621645182440909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_26
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 885
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f8a1c310ae97ec0800000000000000
+      internalID: -3568563938690167029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_27
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 849
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122c4597df1316c80800000000000000
+      internalID: -8331322870926622175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_28
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 849
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c0954478c4f3c40800000000000000
+      internalID: 5494194214266276944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_29
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 745
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35aa9714b5e860040800000000000000
+      internalID: 4613531390879312467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_30
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 687
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0ce8fc4a8e9db20800000000000000
+      internalID: 3159812408131633359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_31
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 689
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ed0b234e1d1e230800000000000000
+      internalID: 3666442349689495159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_32
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 261
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e40f9b930f4dc6b0800000000000000
+      internalID: -5274472711666596633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_33
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 159
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c38c45f2f0c53f0800000000000000
+      internalID: -910836328675394469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_34
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 162
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6f20aaf71a57de0800000000000000
+      internalID: -1335984144760244488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_35
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a5ea293332c7fa0800000000000000
+      internalID: -5801723515548837242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_36
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 151
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da748792d53c02240800000000000000
+      internalID: 4765023210653108141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_37
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 135
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0901024a7a989dcb0800000000000000
+      internalID: -4838684971526778736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_38
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 95
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a0e6667b3074a20800000000000000
+      internalID: 3046407759171815936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_39
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 96
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1561f948998e06530800000000000000
+      internalID: 3846329827827062353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_40
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 97
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e74ba470fc42a9c0800000000000000
+      internalID: -3917484130225666077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_41
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 101
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b339b8397edbafb90800000000000000
+      internalID: -7207239451342564549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_42
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 103
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55dc2b22ebd16ea90800000000000000
+      internalID: -7285102644762063531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_43
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 99
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a953b30efc05ad0800000000000000
+      internalID: -2715442013331416560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_44
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 73
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0dcc7a1e525e020800000000000000
+      internalID: 2370342429993521335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_45
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 73
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0b2d8eabb170970800000000000000
+      internalID: 8720969693010243812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_46
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 81
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3425d8e05ba2824b0800000000000000
+      internalID: -5465071190692507069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_47
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 53
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9467f584baa17d0800000000000000
+      internalID: -2946854678832985648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Sun with Orange Shading_48
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ba7f07a15d160a0800000000000000
+      internalID: -6889991645359002739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Sun with Orange Shading_0: 75219988663666631
+      Pixel Art Sun with Orange Shading_1: 400334015006851607
+      Pixel Art Sun with Orange Shading_10: -6086569817722579560
+      Pixel Art Sun with Orange Shading_11: 8180647115782011256
+      Pixel Art Sun with Orange Shading_12: 7702484097545361291
+      Pixel Art Sun with Orange Shading_13: -5456104283417597078
+      Pixel Art Sun with Orange Shading_14: 8620179335263106131
+      Pixel Art Sun with Orange Shading_15: -8776278093775858054
+      Pixel Art Sun with Orange Shading_16: 8342632518252000174
+      Pixel Art Sun with Orange Shading_17: -1361599181412593219
+      Pixel Art Sun with Orange Shading_18: -9139034137522564865
+      Pixel Art Sun with Orange Shading_19: 4044589856532291252
+      Pixel Art Sun with Orange Shading_2: 286625527147309988
+      Pixel Art Sun with Orange Shading_20: -2158232885789734134
+      Pixel Art Sun with Orange Shading_21: -1973921040850531188
+      Pixel Art Sun with Orange Shading_22: -4420482388605082851
+      Pixel Art Sun with Orange Shading_23: -4081533286639539742
+      Pixel Art Sun with Orange Shading_24: 1469720967078977079
+      Pixel Art Sun with Orange Shading_25: 7092621645182440909
+      Pixel Art Sun with Orange Shading_26: -3568563938690167029
+      Pixel Art Sun with Orange Shading_27: -8331322870926622175
+      Pixel Art Sun with Orange Shading_28: 5494194214266276944
+      Pixel Art Sun with Orange Shading_29: 4613531390879312467
+      Pixel Art Sun with Orange Shading_3: -902939046372137495
+      Pixel Art Sun with Orange Shading_30: 3159812408131633359
+      Pixel Art Sun with Orange Shading_31: 3666442349689495159
+      Pixel Art Sun with Orange Shading_32: -5274472711666596633
+      Pixel Art Sun with Orange Shading_33: -910836328675394469
+      Pixel Art Sun with Orange Shading_34: -1335984144760244488
+      Pixel Art Sun with Orange Shading_35: -5801723515548837242
+      Pixel Art Sun with Orange Shading_36: 4765023210653108141
+      Pixel Art Sun with Orange Shading_37: -4838684971526778736
+      Pixel Art Sun with Orange Shading_38: 3046407759171815936
+      Pixel Art Sun with Orange Shading_39: 3846329827827062353
+      Pixel Art Sun with Orange Shading_4: 5519265898834458523
+      Pixel Art Sun with Orange Shading_40: -3917484130225666077
+      Pixel Art Sun with Orange Shading_41: -7207239451342564549
+      Pixel Art Sun with Orange Shading_42: -7285102644762063531
+      Pixel Art Sun with Orange Shading_43: -2715442013331416560
+      Pixel Art Sun with Orange Shading_44: 2370342429993521335
+      Pixel Art Sun with Orange Shading_45: 8720969693010243812
+      Pixel Art Sun with Orange Shading_46: -5465071190692507069
+      Pixel Art Sun with Orange Shading_47: -2946854678832985648
+      Pixel Art Sun with Orange Shading_48: -6889991645359002739
+      Pixel Art Sun with Orange Shading_5: 8126645664028086105
+      Pixel Art Sun with Orange Shading_6: 2060934889927090144
+      Pixel Art Sun with Orange Shading_7: 2300861946830002253
+      Pixel Art Sun with Orange Shading_8: 2581928610281130465
+      Pixel Art Sun with Orange Shading_9: -525594257247585678
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

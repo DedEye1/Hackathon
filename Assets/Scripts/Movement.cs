@@ -33,7 +33,7 @@ public class Movement : MonoBehaviour
     [SerializeField, Min(0.01f)] private float groundCheckDistance = 0.15f;
 
     private Rigidbody2D body;
-    private bool controlsLocked = true;
+    [SerializeField] private bool controlsLocked = true;
     private bool jumpRequested;
     private bool wasSliding;
     private float lastSlopeAngle;

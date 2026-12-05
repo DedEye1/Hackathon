@@ -1,0 +1,376 @@
+fileFormatVersion: 2
+guid: ad8aaaf7ac1a3159ca1bcf7c53e39cee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3782104746892851517
+    second: Pixel Art City Building Collection_0
+  - first:
+      213: 7723863402421827036
+    second: Pixel Art City Building Collection_1
+  - first:
+      213: -4459629386748240043
+    second: Pixel Art City Building Collection_2
+  - first:
+      213: 7047104973211634458
+    second: Pixel Art City Building Collection_3
+  - first:
+      213: 7143939397779982145
+    second: Pixel Art City Building Collection_4
+  - first:
+      213: -7383457886905689495
+    second: Pixel Art City Building Collection_5
+  - first:
+      213: 3063511978797476715
+    second: Pixel Art City Building Collection_6
+  - first:
+      213: 4787549687177949615
+    second: Pixel Art City Building Collection_7
+  - first:
+      213: -7155960719618387359
+    second: Pixel Art City Building Collection_8
+  - first:
+      213: 6961625870698765327
+    second: Pixel Art City Building Collection_9
+  - first:
+      213: 8340295083928645680
+    second: Pixel Art City Building Collection_10
+  - first:
+      213: -2327068209610382651
+    second: Pixel Art City Building Collection_11
+  - first:
+      213: 6804821978346664770
+    second: Pixel Art City Building Collection_12
+  - first:
+      213: -3768736448345787683
+    second: Pixel Art City Building Collection_13
+  - first:
+      213: 6804883782877354980
+    second: Pixel Art City Building Collection_14
+  - first:
+      213: 4705990163499551587
+    second: Pixel Art City Building Collection_15
+  - first:
+      213: 5487654998195909239
+    second: Pixel Art City Building Collection_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art City Building Collection_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 343
+        width: 683
+        height: 381
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39fdd59a3cbc7430800000000000000
+      internalID: 3782104746892851517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art City Building Collection_1
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 339
+        width: 495
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd53efa77dca03b60800000000000000
+      internalID: 7723863402421827036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art City Building Collection_2
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 343
+        width: 536
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f5afc63b63c12c0800000000000000
+      internalID: -4459629386748240043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art City Building Collection_3
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 370
+        width: 426
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b0b2fc2a85cc160800000000000000
+      internalID: 7047104973211634458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art City Building Collection_4
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 36
+        width: 512
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1470895380f542360800000000000000
+      internalID: 7143939397779982145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art City Building Collection_5
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 35
+        width: 410
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a1eeccb20b88990800000000000000
+      internalID: -7383457886905689495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art City Building Collection_6
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 27
+        width: 421
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ba06dd9e7c38a20800000000000000
+      internalID: 3063511978797476715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art City Building Collection_14
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 0
+        width: 269
+        height: 356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb98382fbdcf6e50800000000000000
+      internalID: 6804883782877354980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1d29a8cd62f806444b240820f09d3bde
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art City Building Collection_0: 3782104746892851517
+      Pixel Art City Building Collection_1: 7723863402421827036
+      Pixel Art City Building Collection_10: 8340295083928645680
+      Pixel Art City Building Collection_11: -2327068209610382651
+      Pixel Art City Building Collection_12: 6804821978346664770
+      Pixel Art City Building Collection_13: -3768736448345787683
+      Pixel Art City Building Collection_14: 6804883782877354980
+      Pixel Art City Building Collection_15: 4705990163499551587
+      Pixel Art City Building Collection_16: 5487654998195909239
+      Pixel Art City Building Collection_2: -4459629386748240043
+      Pixel Art City Building Collection_3: 7047104973211634458
+      Pixel Art City Building Collection_4: 7143939397779982145
+      Pixel Art City Building Collection_5: -7383457886905689495
+      Pixel Art City Building Collection_6: 3063511978797476715
+      Pixel Art City Building Collection_7: 4787549687177949615
+      Pixel Art City Building Collection_8: -7155960719618387359
+      Pixel Art City Building Collection_9: 6961625870698765327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
