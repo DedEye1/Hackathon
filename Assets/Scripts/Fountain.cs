@@ -3,7 +3,7 @@ using UnityEngine;
 public class Fountain : MonoBehaviour
 {
   public float force = 10;
-  void OnTriggerStay2D(Collider2D collision)
+  void OnTriggerEnter2D(Collider2D collision)
   {
     collision.attachedRigidbody.AddForceY(force, ForceMode2D.Impulse);
   }

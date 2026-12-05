@@ -7,7 +7,16 @@ public class Movement : MonoBehaviour
     [SerializeField, Min(0f)] private float minimumSpeed = 4f;
     [SerializeField, Min(0f)] private float maximumSpeed = 24f;
     [SerializeField, Min(1f)] private float downhillGravityMultiplier = 3f;
+    [SerializeField, Range(0f, 1f)] private float uphillGravityCompensation = 0.75f;
     [SerializeField, Min(0f)] private float groundAdhesionAcceleration = 25f;
+    [SerializeField, Min(0f)] private float groundSnapDistance = 0.35f;
+    [SerializeField, Range(0f, 90f)] private float rampLaunchAngle = 25f;
+    [SerializeField, Range(0f, 90f)] private float rampExitAngleChange = 20f;
+
+    [Header("Suspension")]
+    [SerializeField, Min(0f)] private float slopeSampleSpacing = 0.4f;
+    [SerializeField, Min(0f)] private float suspensionStrength = 100f;
+    [SerializeField, Min(0f)] private float suspensionDamping = 12f;
 
     [Header("Visuals")]
     [SerializeField] private Transform characterVisual;
@@ -23,6 +32,8 @@ public class Movement : MonoBehaviour
     private Rigidbody2D body;
     private bool jumpRequested;
     private bool wasSliding;
+    private float lastSlopeAngle;
+    private readonly RaycastHit2D[] groundSnapHits = new RaycastHit2D[8];
     private Quaternion visualRestRotation;
 
     private void Awake()
@@ -48,28 +59,44 @@ public class Movement : MonoBehaviour
     {
         bool shouldJump = jumpRequested;
         jumpRequested = false;
-        bool canUseAdhesion = wasSliding;
+        bool continuingSlide = wasSliding;
         wasSliding = false;
 
         if (groundCheck == null)
             return;
 
-        RaycastHit2D ground = Physics2D.Raycast(
-            groundCheck.position, Vector2.down, groundCheckDistance, groundLayer);
+        float probeDistance = groundCheckDistance + (continuingSlide ? groundSnapDistance : 0f);
+        Vector2 probeOrigin = groundCheck.position;
+        RaycastHit2D ground = ProbeGround(probeOrigin, probeDistance, 0.05f);
 
-        // A ray starting inside a collider can report an artificial upward normal.
-        if (ground.collider == null || ground.fraction == 0f || ground.normal.y <= 0f)
+        if (!IsGroundHit(ground))
             return;
 
         Vector2 velocity = body.linearVelocity;
-        float separationSpeed = Vector2.Dot(velocity, ground.normal);
-        float adhesionStep = groundAdhesionAcceleration * Time.fixedDeltaTime;
-        float allowedSeparationSpeed = canUseAdhesion ? Mathf.Max(0.1f, adhesionStep) : 0.1f;
-        // Keep the launch velocity when the surface falls away faster than adhesion can follow.
-        if (separationSpeed > allowedSeparationSpeed)
+        if (!continuingSlide && Vector2.Dot(velocity, ground.normal) > 0.1f)
             return;
 
-        Vector2 tangent = new Vector2(ground.normal.y, -ground.normal.x);
+        float rawSlopeAngle = Mathf.Atan2(-ground.normal.x, ground.normal.y) * Mathf.Rad2Deg;
+        if (continuingSlide && !shouldJump && velocity.y > 0f
+            && lastSlopeAngle >= rampLaunchAngle
+            && lastSlopeAngle - rawSlopeAngle >= rampExitAngleChange)
+            return;
+
+        Vector2 normal = ground.normal;
+        if (slopeSampleSpacing > 0f)
+        {
+            Vector2 sampleOffset = Vector2.right * slopeSampleSpacing;
+            RaycastHit2D rear = ProbeGround(probeOrigin - sampleOffset, probeDistance, slopeSampleSpacing);
+            RaycastHit2D front = ProbeGround(probeOrigin + sampleOffset, probeDistance, slopeSampleSpacing);
+            Vector2 combinedNormal = ground.normal * 2f;
+            if (IsGroundHit(rear))
+                combinedNormal += rear.normal;
+            if (IsGroundHit(front))
+                combinedNormal += front.normal;
+            normal = combinedNormal.normalized;
+        }
+
+        Vector2 tangent = new Vector2(normal.y, -normal.x);
         if (characterVisual != null)
         {
             float slopeAngle = Mathf.Atan2(tangent.y, tangent.x) * Mathf.Rad2Deg;
@@ -81,23 +108,68 @@ public class Movement : MonoBehaviour
         float slopeAcceleration = Vector2.Dot(Physics2D.gravity * body.gravityScale, tangent);
         // The physics step already applies ordinary gravity.
         float extraAcceleration = Mathf.Max(0f, slopeAcceleration) * (downhillGravityMultiplier - 1f);
+        if (!shouldJump)
+            extraAcceleration -= Mathf.Min(0f, slopeAcceleration) * uphillGravityCompensation;
+
         speed = Mathf.Clamp(speed + extraAcceleration * Time.fixedDeltaTime,
             minimumSpeed, Mathf.Max(minimumSpeed, maximumSpeed));
+        float normalSpeed = Vector2.Dot(velocity, normal);
         velocity = tangent * speed;
 
         if (shouldJump)
         {
             // Keep the takeoff speed away from the surface independent of its slope.
-            velocity += ground.normal * jumpSpeed;
+            velocity += normal * jumpSpeed;
         }
         else
         {
-            // Spend part of the adhesion on cancelling separation and use the rest to press down.
-            float remainingAdhesion = Mathf.Max(0f, adhesionStep - Mathf.Max(0f, separationSpeed));
-            velocity -= ground.normal * remainingAdhesion;
+            float gap = continuingSlide ? GetGroundGap() : 0f;
+            float suspensionSpeed = -groundAdhesionAcceleration * Time.fixedDeltaTime;
+            if (gap > 0f)
+            {
+                float closingSpeed = Mathf.Max(0f, -normalSpeed);
+                float springAcceleration = groundAdhesionAcceleration
+                    + suspensionStrength * gap - suspensionDamping * closingSpeed;
+                suspensionSpeed = -Mathf.Max(0f, closingSpeed + springAcceleration * Time.fixedDeltaTime);
+            }
+
+            velocity += normal * suspensionSpeed;
             wasSliding = true;
+            lastSlopeAngle = rawSlopeAngle;
         }
 
         body.linearVelocity = velocity;
+    }
+
+    private RaycastHit2D ProbeGround(Vector2 origin, float distance, float lift)
+    {
+        return Physics2D.Raycast(origin + Vector2.up * lift, Vector2.down, distance + lift, groundLayer);
+    }
+
+    private static bool IsGroundHit(RaycastHit2D hit)
+    {
+        // A ray starting inside a collider can report an artificial upward normal.
+        return hit.collider != null && hit.fraction > 0f && hit.normal.y > 0f;
+    }
+
+    private float GetGroundGap()
+    {
+        if (groundSnapDistance <= 0f)
+            return 0f;
+
+        ContactFilter2D filter = new ContactFilter2D();
+        filter.SetLayerMask(groundLayer);
+        filter.useTriggers = false;
+        int hitCount = body.Cast(Vector2.down, filter, groundSnapHits, groundSnapDistance);
+
+        float nearestDistance = float.PositiveInfinity;
+        for (int i = 0; i < hitCount; i++)
+        {
+            RaycastHit2D hit = groundSnapHits[i];
+            if (hit.normal.y > 0f)
+                nearestDistance = Mathf.Min(nearestDistance, hit.distance);
+        }
+
+        return nearestDistance <= groundSnapDistance ? nearestDistance : 0f;
     }
 }
