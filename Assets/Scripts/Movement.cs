@@ -20,6 +20,9 @@ public class Movement : MonoBehaviour
 
     [Header("Visuals")]
     [SerializeField] private Transform characterVisual;
+    [SerializeField] private SpriteRenderer playerSpriteRenderer;
+    [SerializeField] private Sprite slideSprite;
+    [SerializeField] private Sprite jumpSprite;
 
     [Header("Jump")]
     [SerializeField, Min(0f)] private float jumpSpeed = 7f;
@@ -139,6 +142,16 @@ public class Movement : MonoBehaviour
         }
 
         body.linearVelocity = velocity;
+    }
+
+    private void LateUpdate()
+    {
+        if (playerSpriteRenderer == null || slideSprite == null || jumpSprite == null)
+            return;
+
+        Sprite currentSprite = wasSliding ? slideSprite : jumpSprite;
+        if (playerSpriteRenderer.sprite != currentSprite)
+            playerSpriteRenderer.sprite = currentSprite;
     }
 
     private RaycastHit2D ProbeGround(Vector2 origin, float distance, float lift)

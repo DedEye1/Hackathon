@@ -1,0 +1,350 @@
+fileFormatVersion: 2
+guid: 10d5885c53e3f53b69e7d23431c83115
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8919224158860130893
+    second: Pixel Bird Skateboard Trick Sprites_0
+  - first:
+      213: 8203766457624005464
+    second: Pixel Bird Skateboard Trick Sprites_1
+  - first:
+      213: 7405900381212900172
+    second: Pixel Bird Skateboard Trick Sprites_2
+  - first:
+      213: 7953463048911591619
+    second: Pixel Bird Skateboard Trick Sprites_3
+  - first:
+      213: -3431265308194250122
+    second: Pixel Bird Skateboard Trick Sprites_4
+  - first:
+      213: -5036054941760649675
+    second: Pixel Bird Skateboard Trick Sprites_5
+  - first:
+      213: -7591168254299253783
+    second: Pixel Bird Skateboard Trick Sprites_6
+  - first:
+      213: 2871926791288393350
+    second: Pixel Bird Skateboard Trick Sprites_7
+  - first:
+      213: 2858103760316016721
+    second: Pixel Bird Skateboard Trick Sprites_8
+  - first:
+      213: -4158136317473356782
+    second: Pixel Bird Skateboard Trick Sprites_9
+  - first:
+      213: -8078817034168215862
+    second: Pixel Bird Skateboard Trick Sprites_10
+  - first:
+      213: 2994704502385004479
+    second: Pixel Bird Skateboard Trick Sprites_11
+  - first:
+      213: 9038649715371563639
+    second: Pixel Bird Skateboard Trick Sprites_12
+  - first:
+      213: -6021343759131433262
+    second: Pixel Bird Skateboard Trick Sprites_13
+  - first:
+      213: 3075080481752639169
+    second: Pixel Bird Skateboard Trick Sprites_14
+  - first:
+      213: -7655864314285576987
+    second: Pixel Bird Skateboard Trick Sprites_15
+  - first:
+      213: 6629757290554265060
+    second: Pixel Bird Skateboard Trick Sprites_16
+  - first:
+      213: -7526940053228895459
+    second: Pixel Bird Skateboard Trick Sprites_17
+  - first:
+      213: 4088821104253957990
+    second: Pixel Bird Skateboard Trick Sprites_18
+  - first:
+      213: 247086956389935907
+    second: Pixel Bird Skateboard Trick Sprites_19
+  - first:
+      213: -4786436701265750129
+    second: Pixel Bird Skateboard Trick Sprites_20
+  - first:
+      213: 2694099494105981090
+    second: Pixel Bird Skateboard Trick Sprites_21
+  - first:
+      213: 9050765307845018397
+    second: Pixel Bird Skateboard Trick Sprites_22
+  - first:
+      213: 5247360183587546990
+    second: Pixel Bird Skateboard Trick Sprites_23
+  - first:
+      213: 4672210559726229186
+    second: Pixel Bird Skateboard Trick Sprites_24
+  - first:
+      213: -6023096330191081511
+    second: Pixel Bird Skateboard Trick Sprites_25
+  - first:
+      213: 8974738256720657785
+    second: Pixel Bird Skateboard Trick Sprites_26
+  - first:
+      213: 5317142206264650105
+    second: Pixel Bird Skateboard Trick Sprites_27
+  - first:
+      213: -5704226149240198662
+    second: Pixel Bird Skateboard Trick Sprites_28
+  - first:
+      213: -4792857040744598680
+    second: Pixel Bird Skateboard Trick Sprites_29
+  - first:
+      213: -1503718728265283327
+    second: Pixel Bird Skateboard Trick Sprites_30
+  - first:
+      213: 124284081362274341
+    second: Pixel Bird Skateboard Trick Sprites_31
+  - first:
+      213: -2937482992143210418
+    second: Pixel Bird Skateboard Trick Sprites_32
+  - first:
+      213: -6897776010789145650
+    second: Pixel Bird Skateboard Trick Sprites_33
+  - first:
+      213: -4736380661497213801
+    second: Pixel Bird Skateboard Trick Sprites_34
+  - first:
+      213: -7877281606824542449
+    second: Pixel Bird Skateboard Trick Sprites_35
+  - first:
+      213: -2962019316003123186
+    second: Pixel Bird Skateboard Trick Sprites_36
+  - first:
+      213: -3102070035075283970
+    second: Pixel Bird Skateboard Trick Sprites_37
+  - first:
+      213: -8482187223483912371
+    second: Pixel Bird Skateboard Trick Sprites_38
+  - first:
+      213: 8537328504027811044
+    second: Pixel Bird Skateboard Trick Sprites_39
+  - first:
+      213: -5344243750167302871
+    second: Pixel Bird Skateboard Trick Sprites_40
+  - first:
+      213: 1591205918198880472
+    second: Pixel Bird Skateboard Trick Sprites_41
+  - first:
+      213: -2577834928831464283
+    second: Pixel Bird Skateboard Trick Sprites_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Bird Skateboard Trick Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 21
+        width: 621
+        height: 645
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ab0fccd1377cb70800000000000000
+      internalID: 8919224158860130893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Bird Skateboard Trick Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 141
+        width: 638
+        height: 603
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b81f6b022a9d170800000000000000
+      internalID: 8203766457624005464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f2d62494f8f63ca10a51400410c84f3b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel Bird Skateboard Trick Sprites_0: 8919224158860130893
+      Pixel Bird Skateboard Trick Sprites_1: 8203766457624005464
+      Pixel Bird Skateboard Trick Sprites_10: -8078817034168215862
+      Pixel Bird Skateboard Trick Sprites_11: 2994704502385004479
+      Pixel Bird Skateboard Trick Sprites_12: 9038649715371563639
+      Pixel Bird Skateboard Trick Sprites_13: -6021343759131433262
+      Pixel Bird Skateboard Trick Sprites_14: 3075080481752639169
+      Pixel Bird Skateboard Trick Sprites_15: -7655864314285576987
+      Pixel Bird Skateboard Trick Sprites_16: 6629757290554265060
+      Pixel Bird Skateboard Trick Sprites_17: -7526940053228895459
+      Pixel Bird Skateboard Trick Sprites_18: 4088821104253957990
+      Pixel Bird Skateboard Trick Sprites_19: 247086956389935907
+      Pixel Bird Skateboard Trick Sprites_2: 7405900381212900172
+      Pixel Bird Skateboard Trick Sprites_20: -4786436701265750129
+      Pixel Bird Skateboard Trick Sprites_21: 2694099494105981090
+      Pixel Bird Skateboard Trick Sprites_22: 9050765307845018397
+      Pixel Bird Skateboard Trick Sprites_23: 5247360183587546990
+      Pixel Bird Skateboard Trick Sprites_24: 4672210559726229186
+      Pixel Bird Skateboard Trick Sprites_25: -6023096330191081511
+      Pixel Bird Skateboard Trick Sprites_26: 8974738256720657785
+      Pixel Bird Skateboard Trick Sprites_27: 5317142206264650105
+      Pixel Bird Skateboard Trick Sprites_28: -5704226149240198662
+      Pixel Bird Skateboard Trick Sprites_29: -4792857040744598680
+      Pixel Bird Skateboard Trick Sprites_3: 7953463048911591619
+      Pixel Bird Skateboard Trick Sprites_30: -1503718728265283327
+      Pixel Bird Skateboard Trick Sprites_31: 124284081362274341
+      Pixel Bird Skateboard Trick Sprites_32: -2937482992143210418
+      Pixel Bird Skateboard Trick Sprites_33: -6897776010789145650
+      Pixel Bird Skateboard Trick Sprites_34: -4736380661497213801
+      Pixel Bird Skateboard Trick Sprites_35: -7877281606824542449
+      Pixel Bird Skateboard Trick Sprites_36: -2962019316003123186
+      Pixel Bird Skateboard Trick Sprites_37: -3102070035075283970
+      Pixel Bird Skateboard Trick Sprites_38: -8482187223483912371
+      Pixel Bird Skateboard Trick Sprites_39: 8537328504027811044
+      Pixel Bird Skateboard Trick Sprites_4: -3431265308194250122
+      Pixel Bird Skateboard Trick Sprites_40: -5344243750167302871
+      Pixel Bird Skateboard Trick Sprites_41: 1591205918198880472
+      Pixel Bird Skateboard Trick Sprites_42: -2577834928831464283
+      Pixel Bird Skateboard Trick Sprites_5: -5036054941760649675
+      Pixel Bird Skateboard Trick Sprites_6: -7591168254299253783
+      Pixel Bird Skateboard Trick Sprites_7: 2871926791288393350
+      Pixel Bird Skateboard Trick Sprites_8: 2858103760316016721
+      Pixel Bird Skateboard Trick Sprites_9: -4158136317473356782
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
