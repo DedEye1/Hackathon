@@ -3,6 +3,8 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class Movement : MonoBehaviour
 {
+    private const float JumpBufferDuration = 0.1f;
+
     [Header("Sliding")]
     [SerializeField, Min(0f)] private float minimumSpeed = 4f;
     [SerializeField, Min(0f)] private float maximumSpeed = 24f;
@@ -34,10 +36,11 @@ public class Movement : MonoBehaviour
 
     private Rigidbody2D body;
     [SerializeField] private bool controlsLocked = true;
-    private bool jumpRequested;
+    private float jumpBufferRemaining;
     private bool wasSliding;
     private float lastSlopeAngle;
     private readonly RaycastHit2D[] groundSnapHits = new RaycastHit2D[8];
+    private readonly RaycastHit2D[] groundProbeHits = new RaycastHit2D[8];
     private Quaternion visualRestRotation;
 
     private void Awake()
@@ -49,7 +52,7 @@ public class Movement : MonoBehaviour
 
     private void OnDisable()
     {
-        jumpRequested = false;
+        jumpBufferRemaining = 0f;
         wasSliding = false;
     }
 
@@ -58,26 +61,27 @@ public class Movement : MonoBehaviour
         if (controlsLocked)
             return;
 
-        jumpRequested |= Input.GetKeyDown(KeyCode.Space)
-            || (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began);
+        if (Input.GetKeyDown(KeyCode.Space)
+            || (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began))
+            jumpBufferRemaining = JumpBufferDuration;
     }
 
     public void SetControlsLocked(bool locked)
     {
         controlsLocked = locked;
-        jumpRequested = false;
+        jumpBufferRemaining = 0f;
     }
 
     public void NotifyExternalLaunch()
     {
-        jumpRequested = false;
+        jumpBufferRemaining = 0f;
         wasSliding = false;
     }
 
     private void FixedUpdate()
     {
-        bool shouldJump = jumpRequested;
-        jumpRequested = false;
+        bool shouldJump = jumpBufferRemaining > 0f;
+        jumpBufferRemaining = Mathf.Max(0f, jumpBufferRemaining - Time.fixedDeltaTime);
         bool continuingSlide = wasSliding;
         wasSliding = false;
 
@@ -137,6 +141,7 @@ public class Movement : MonoBehaviour
 
         if (shouldJump)
         {
+            jumpBufferRemaining = 0f;
             // Keep the takeoff speed away from the surface independent of its slope.
             velocity += normal * jumpSpeed;
         }
@@ -172,7 +177,19 @@ public class Movement : MonoBehaviour
 
     private RaycastHit2D ProbeGround(Vector2 origin, float distance, float lift)
     {
-        return Physics2D.Raycast(origin + Vector2.up * lift, Vector2.down, distance + lift, groundLayer);
+        ContactFilter2D filter = new ContactFilter2D();
+        filter.SetLayerMask(groundLayer);
+        filter.useTriggers = false;
+        int hitCount = Physics2D.Raycast(origin + Vector2.up * lift, Vector2.down,
+            filter, groundProbeHits, distance + lift);
+
+        for (int i = 0; i < hitCount; i++)
+        {
+            if (IsGroundHit(groundProbeHits[i]))
+                return groundProbeHits[i];
+        }
+
+        return default;
     }
 
     private static bool IsGroundHit(RaycastHit2D hit)
