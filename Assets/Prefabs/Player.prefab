@@ -198,6 +198,7 @@ GameObject:
   - component: {fileID: 8503512916345129085}
   - component: {fileID: 2965585130108361878}
   - component: {fileID: 5041030523383828270}
+  - component: {fileID: 11400001}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -569,3 +570,15 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &11400001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4219983273477163702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3a7cb27a10f416f9ad4f7e50eeb69c4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerCurrency

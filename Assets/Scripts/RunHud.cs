@@ -7,19 +7,30 @@ public sealed class RunHud : MonoBehaviour
     [SerializeField] private Text coinCountText;
     [SerializeField] private Text healthText;
     [SerializeField] private PlayerHealth playerHealth;
+    [SerializeField] private PlayerCurrency playerCurrency;
 
     private int displayedSeconds = -1;
     private int displayedHealthPercent = -1;
-
-    private void Start()
-    {
-        coinCountText.text = "0";
-    }
+    private int displayedCoins = -1;
 
     private void Update()
     {
         RefreshTimer();
         RefreshHealth();
+        RefreshCoins();
+    }
+
+    private void RefreshCoins()
+    {
+        if (playerCurrency == null || coinCountText == null)
+            return;
+
+        int count = playerCurrency.Count;
+        if (displayedCoins == count)
+            return;
+
+        displayedCoins = count;
+        coinCountText.text = count.ToString();
     }
 
     private void RefreshHealth()

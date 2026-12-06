@@ -5134,6 +5134,7 @@ MonoBehaviour:
   coinCountText: {fileID: 810000063}
   healthText: {fileID: 810000083}
   playerHealth: {fileID: 6503890823237886201}
+  playerCurrency: {fileID: 810000084}
 --- !u!1 &810000010
 GameObject:
   m_ObjectHideFlags: 0
@@ -10996,6 +10997,7 @@ GameObject:
   - component: {fileID: 6213784990220934038}
   - component: {fileID: 4245001077167884334}
   - component: {fileID: 6503890823237886201}
+  - component: {fileID: 810000084}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -11119,6 +11121,108 @@ MonoBehaviour:
   verticalLookAheadTime: 0.35
   maxVerticalLookAhead: 3
   smoothTime: 0.2
+--- !u!114 &810000084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5011511454717545910}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3a7cb27a10f416f9ad4f7e50eeb69c4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerCurrency
+--- !u!1001 &810000085
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+      propertyPath: m_Name
+      value: Coin 01
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -115
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 107
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+--- !u!4 &810000086 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+  m_PrefabInstance: {fileID: 810000085}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &810000087
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+      propertyPath: m_Name
+      value: Coin 02
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -105
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 102
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+--- !u!4 &810000088 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+  m_PrefabInstance: {fileID: 810000087}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &810000089
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 100000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+      propertyPath: m_Name
+      value: Coin 03
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -100
+      objectReference: {fileID: 0}
+    - target: {fileID: 400000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 100.9
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+--- !u!4 &810000090 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400000, guid: 1177528d361c44b6b3a4d26800563a3d, type: 3}
+  m_PrefabInstance: {fileID: 810000089}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -11163,3 +11267,6 @@ SceneRoots:
   - {fileID: 2015363346}
   - {fileID: 1701887236}
   - {fileID: 746865649}
+  - {fileID: 810000086}
+  - {fileID: 810000088}
+  - {fileID: 810000090}
