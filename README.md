@@ -31,3 +31,21 @@
 | Rock | JonasBlakewood | CC BY · [Pixabay](https://pixabay.com/music/rock-rock-619938/) |
 | Punch 05 | Universfield | CC BY · [Pixabay](https://pixabay.com/sound-effects/punch-05-634843/) |
 | Water Splash | Universfield | CC BY · [Pixabay](https://pixabay.com/sound-effects/water-splash-199583/) |
+
+## Скриншоты
+
+![Стартовый экран](Screenshots/Title.png)
+
+*Стартовый экран*
+
+![Игровой процесс](Screenshots/Gameplay.png)
+
+*Игровой процесс*
+
+![Меню паузы](Screenshots/Menu.png)
+
+*Меню паузы*
+
+![Итоговый экран](Screenshots/Results.png)
+
+*Итоговый экран*
