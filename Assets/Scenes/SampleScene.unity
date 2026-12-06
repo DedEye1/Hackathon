@@ -3344,6 +3344,7 @@ MonoBehaviour:
   elapsedTimeText: {fileID: 810000043}
   coinCountText: {fileID: 810000063}
   healthText: {fileID: 810000083}
+  playerHealth: {fileID: 6503890823237886201}
 --- !u!1 &810000010
 GameObject:
   m_ObjectHideFlags: 0
