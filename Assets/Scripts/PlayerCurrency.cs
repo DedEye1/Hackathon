@@ -7,7 +7,7 @@ public sealed class PlayerCurrency : MonoBehaviour
 
     public int Count { get; private set; }
 
-    public void AddCoin(AudioClip pickupSound = null)
+    public void AddCoin(AudioClip pickupSound = null, float pickupVolume = 1f)
     {
         Count++;
 
@@ -21,6 +21,6 @@ public sealed class PlayerCurrency : MonoBehaviour
             pickupAudio.spatialBlend = 0f;
         }
 
-        pickupAudio.PlayOneShot(pickupSound);
+        pickupAudio.PlayOneShot(pickupSound, pickupVolume);
     }
 }

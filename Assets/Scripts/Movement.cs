@@ -26,6 +26,9 @@ public class Movement : MonoBehaviour
     [SerializeField] private Sprite slideSprite;
     [SerializeField] private Sprite jumpSprite;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource slideAudio;
+
     [Header("Jump")]
     [SerializeField, Min(0f)] private float jumpSpeed = 7f;
 
@@ -54,6 +57,8 @@ public class Movement : MonoBehaviour
     {
         jumpBufferRemaining = 0f;
         wasSliding = false;
+        if (slideAudio != null)
+            slideAudio.Stop();
     }
 
     private void Update()
@@ -167,6 +172,15 @@ public class Movement : MonoBehaviour
 
     private void LateUpdate()
     {
+        if (slideAudio != null)
+        {
+            bool shouldPlay = wasSliding && Time.timeScale > 0f;
+            if (shouldPlay && !slideAudio.isPlaying)
+                slideAudio.Play();
+            else if (!shouldPlay && slideAudio.isPlaying)
+                slideAudio.Stop();
+        }
+
         if (playerSpriteRenderer == null || slideSprite == null || jumpSprite == null)
             return;
 

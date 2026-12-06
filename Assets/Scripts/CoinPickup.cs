@@ -5,6 +5,7 @@ using UnityEngine;
 public sealed class CoinPickup : MonoBehaviour
 {
     [SerializeField] private AudioClip pickupSound;
+    [SerializeField, Range(0f, 1f)] private float pickupVolume = 1f;
 
     private bool collected;
 
@@ -21,7 +22,7 @@ public sealed class CoinPickup : MonoBehaviour
             return;
 
         collected = true;
-        currency.AddCoin(pickupSound);
+        currency.AddCoin(pickupSound, pickupVolume);
         Destroy(gameObject);
     }
 }
