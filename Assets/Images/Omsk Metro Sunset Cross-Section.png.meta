@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: bd7e30f0099b1426dad45048cb0e792a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3821553250370545924
+    second: Omsk Metro Sunset Cross-Section_0
+  - first:
+      213: 6714318567035626511
+    second: Omsk Metro Sunset Cross-Section_1
+  - first:
+      213: -8366126880937250219
+    second: Omsk Metro Sunset Cross-Section_2
+  - first:
+      213: 1459007388695279748
+    second: Omsk Metro Sunset Cross-Section_3
+  - first:
+      213: 395514532473513301
+    second: Omsk Metro Sunset Cross-Section_4
+  - first:
+      213: 3580016505394421028
+    second: Omsk Metro Sunset Cross-Section_5
+  - first:
+      213: -3015468619573354272
+    second: Omsk Metro Sunset Cross-Section_6
+  - first:
+      213: 2226436679747203560
+    second: Omsk Metro Sunset Cross-Section_7
+  - first:
+      213: -3043032579243097938
+    second: Omsk Metro Sunset Cross-Section_8
+  - first:
+      213: 4840604165263154051
+    second: Omsk Metro Sunset Cross-Section_9
+  - first:
+      213: -5165384090387922689
+    second: Omsk Metro Sunset Cross-Section_10
+  - first:
+      213: 3449996680515328731
+    second: Omsk Metro Sunset Cross-Section_11
+  - first:
+      213: 694019638037037406
+    second: Omsk Metro Sunset Cross-Section_12
+  - first:
+      213: 4935549700071164772
+    second: Omsk Metro Sunset Cross-Section_13
+  - first:
+      213: 6030268966841425536
+    second: Omsk Metro Sunset Cross-Section_14
+  - first:
+      213: 5995221134563492311
+    second: Omsk Metro Sunset Cross-Section_15
+  - first:
+      213: 994368328640068154
+    second: Omsk Metro Sunset Cross-Section_16
+  - first:
+      213: -5638052837467635714
+    second: Omsk Metro Sunset Cross-Section_17
+  - first:
+      213: -2670810482245496262
+    second: Omsk Metro Sunset Cross-Section_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 2172
+        height: 698
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409639a0f62e80530800000000000000
+      internalID: 3821553250370545924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_1
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 689
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04e7f8a92d0e2d50800000000000000
+      internalID: 6714318567035626511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_2
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 665
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55273eb6deb85eb80800000000000000
+      internalID: -8366126880937250219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_3
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 673
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4883ad76d7f6f3410800000000000000
+      internalID: 1459007388695279748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_4
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 669
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555a69b2f562d7500800000000000000
+      internalID: 395514532473513301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_5
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 669
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42dd11e3b06cea130800000000000000
+      internalID: 3580016505394421028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_6
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 659
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e02ef26447e626d0800000000000000
+      internalID: -3015468619573354272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_7
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 661
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e17b333d54e5ee10800000000000000
+      internalID: 2226436679747203560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_8
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 651
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0464aedf9f4c5d0800000000000000
+      internalID: -3043032579243097938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_9
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 661
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b59c877d74d2340800000000000000
+      internalID: 4840604165263154051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_10
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 651
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff049f3898ed058b0800000000000000
+      internalID: -5165384090387922689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_11
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 640
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda946ab3b9d0ef20800000000000000
+      internalID: 3449996680515328731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_12
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 642
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51c7580f27a1a900800000000000000
+      internalID: 694019638037037406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_13
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 626
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b07047d489e7440800000000000000
+      internalID: 4935549700071164772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_14
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 627
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e15a4fca1dfa350800000000000000
+      internalID: 6030268966841425536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_15
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 612
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1429b9bdd433350800000000000000
+      internalID: 5995221134563492311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_16
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 622
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a7d7cf9b4bccd00800000000000000
+      internalID: 994368328640068154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_17
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 614
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effbbd5e0dc91c1b0800000000000000
+      internalID: -5638052837467635714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omsk Metro Sunset Cross-Section_18
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 15
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a321e5754006fead0800000000000000
+      internalID: -2670810482245496262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Omsk Metro Sunset Cross-Section_0: 3821553250370545924
+      Omsk Metro Sunset Cross-Section_1: 6714318567035626511
+      Omsk Metro Sunset Cross-Section_10: -5165384090387922689
+      Omsk Metro Sunset Cross-Section_11: 3449996680515328731
+      Omsk Metro Sunset Cross-Section_12: 694019638037037406
+      Omsk Metro Sunset Cross-Section_13: 4935549700071164772
+      Omsk Metro Sunset Cross-Section_14: 6030268966841425536
+      Omsk Metro Sunset Cross-Section_15: 5995221134563492311
+      Omsk Metro Sunset Cross-Section_16: 994368328640068154
+      Omsk Metro Sunset Cross-Section_17: -5638052837467635714
+      Omsk Metro Sunset Cross-Section_18: -2670810482245496262
+      Omsk Metro Sunset Cross-Section_2: -8366126880937250219
+      Omsk Metro Sunset Cross-Section_3: 1459007388695279748
+      Omsk Metro Sunset Cross-Section_4: 395514532473513301
+      Omsk Metro Sunset Cross-Section_5: 3580016505394421028
+      Omsk Metro Sunset Cross-Section_6: -3015468619573354272
+      Omsk Metro Sunset Cross-Section_7: 2226436679747203560
+      Omsk Metro Sunset Cross-Section_8: -3043032579243097938
+      Omsk Metro Sunset Cross-Section_9: 4840604165263154051
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

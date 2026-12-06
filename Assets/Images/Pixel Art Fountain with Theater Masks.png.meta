@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: f344e1e195569e31fba8b6dac557403f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1847405637613253449
+    second: Pixel Art Fountain with Theater Masks_0
+  - first:
+      213: -936498113018193555
+    second: Pixel Art Fountain with Theater Masks_1
+  - first:
+      213: 3873858717029429951
+    second: Pixel Art Fountain with Theater Masks_2
+  - first:
+      213: -319889361171284966
+    second: Pixel Art Fountain with Theater Masks_3
+  - first:
+      213: 7813070229047242034
+    second: Pixel Art Fountain with Theater Masks_4
+  - first:
+      213: 2933853491397108535
+    second: Pixel Art Fountain with Theater Masks_5
+  - first:
+      213: -8967723962713116019
+    second: Pixel Art Fountain with Theater Masks_6
+  - first:
+      213: -859543803856366449
+    second: Pixel Art Fountain with Theater Masks_7
+  - first:
+      213: -172357001161345806
+    second: Pixel Art Fountain with Theater Masks_8
+  - first:
+      213: 7646945608270413748
+    second: Pixel Art Fountain with Theater Masks_9
+  - first:
+      213: 7295798757448597127
+    second: Pixel Art Fountain with Theater Masks_10
+  - first:
+      213: 1629020288442868630
+    second: Pixel Art Fountain with Theater Masks_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1753
+        height: 865
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc020e4c52bc56e0800000000000000
+      internalID: -1847405637613253449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_1
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 370
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d691ab09de3e003f0800000000000000
+      internalID: -936498113018193555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 336
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2f6928af5b2c530800000000000000
+      internalID: 3873858717029429951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 255
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c75f322568f8bf0800000000000000
+      internalID: -319889361171284966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_4
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 275
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d6a875af99d6c60800000000000000
+      internalID: 7813070229047242034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_5
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 225
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733a3c9c43427b820800000000000000
+      internalID: 2933853491397108535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_6
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 227
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82f9b6a19e3c8380800000000000000
+      internalID: -8967723962713116019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_7
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 226
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84d046e6794214f0800000000000000
+      internalID: -859543803856366449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 119
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4f93b783aab9df0800000000000000
+      internalID: -172357001161345806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_9
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 31
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bff0b5f3886f1a60800000000000000
+      internalID: 7646945608270413748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_10
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 39
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78eb57aa052ef3560800000000000000
+      internalID: 7295798757448597127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Fountain with Theater Masks_11
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 33
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693aa8842517b9610800000000000000
+      internalID: 1629020288442868630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Fountain with Theater Masks_0: -1847405637613253449
+      Pixel Art Fountain with Theater Masks_1: -936498113018193555
+      Pixel Art Fountain with Theater Masks_10: 7295798757448597127
+      Pixel Art Fountain with Theater Masks_11: 1629020288442868630
+      Pixel Art Fountain with Theater Masks_2: 3873858717029429951
+      Pixel Art Fountain with Theater Masks_3: -319889361171284966
+      Pixel Art Fountain with Theater Masks_4: 7813070229047242034
+      Pixel Art Fountain with Theater Masks_5: 2933853491397108535
+      Pixel Art Fountain with Theater Masks_6: -8967723962713116019
+      Pixel Art Fountain with Theater Masks_7: -859543803856366449
+      Pixel Art Fountain with Theater Masks_8: -172357001161345806
+      Pixel Art Fountain with Theater Masks_9: 7646945608270413748
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
