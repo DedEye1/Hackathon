@@ -8,13 +8,16 @@ public sealed class SceneMenu : MonoBehaviour
     [SerializeField] private GameObject pausePanel;
     [SerializeField] private Button firstPauseButton;
     [SerializeField] private Movement playerMovement;
+    [SerializeField] private Text panelTitle;
+    [SerializeField] private Text resultsText;
 
     private bool isPaused;
+    private bool runFinished;
     private float previousTimeScale;
 
     private void Update()
     {
-        if (pausePanel != null && Input.GetKeyDown(KeyCode.Escape))
+        if (!runFinished && pausePanel != null && Input.GetKeyDown(KeyCode.Escape))
             SetPaused(!isPaused);
     }
 
@@ -49,6 +52,29 @@ public sealed class SceneMenu : MonoBehaviour
 #else
         Application.Quit();
 #endif
+    }
+
+    public void ShowResults(int photoCount)
+    {
+        ShowEndOfRun("Результаты", photoCount);
+    }
+
+    public void ShowDefeat(int photoCount)
+    {
+        ShowEndOfRun("Поражение", photoCount);
+    }
+
+    private void ShowEndOfRun(string title, int photoCount)
+    {
+        if (runFinished || pausePanel == null || panelTitle == null || resultsText == null)
+            return;
+
+        runFinished = true;
+        int elapsedSeconds = (int)Time.timeSinceLevelLoadAsDouble;
+        panelTitle.text = title;
+        resultsText.text = $"Время: {RunHud.FormatElapsedTime(elapsedSeconds)}    Фото: {photoCount}";
+        resultsText.gameObject.SetActive(true);
+        SetPaused(true);
     }
 
     private void SetPaused(bool paused)

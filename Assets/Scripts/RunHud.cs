@@ -53,6 +53,8 @@ public sealed class RunHud : MonoBehaviour
             return;
 
         displayedSeconds = seconds;
-        elapsedTimeText.text = $"{seconds / 60:00}:{seconds % 60:00}";
+        elapsedTimeText.text = FormatElapsedTime(seconds);
     }
+
+    public static string FormatElapsedTime(int seconds) => $"{seconds / 60:00}:{seconds % 60:00}";
 }

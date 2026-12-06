@@ -6,6 +6,7 @@ public class PlayerLoss : MonoBehaviour
 {
     [SerializeField, Min(0.01f)] private float stoppedDistance = 0.1f;
     [SerializeField, Min(0.1f)] private float stoppedDuration = 1.5f;
+    [SerializeField] private SceneMenu sceneMenu;
 
     private Rigidbody2D body;
     private Movement movement;
@@ -70,14 +71,11 @@ public class PlayerLoss : MonoBehaviour
         body.linearVelocity = Vector2.zero;
         body.angularVelocity = 0f;
         body.constraints = RigidbodyConstraints2D.FreezeAll;
-    }
 
-    private void OnGUI()
-    {
-        if (!HasLost)
-            return;
-
-        Rect panel = new Rect((Screen.width - 200f) * 0.5f, (Screen.height - 44f) * 0.5f, 200f, 44f);
-        GUI.Box(panel, "Game Over");
+        if (sceneMenu != null)
+        {
+            int photoCount = TryGetComponent<PlayerCurrency>(out var currency) ? currency.Count : 0;
+            sceneMenu.ShowDefeat(photoCount);
+        }
     }
 }
