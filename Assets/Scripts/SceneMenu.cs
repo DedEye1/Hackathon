@@ -88,7 +88,7 @@ public sealed class SceneMenu : MonoBehaviour
         isPaused = paused;
         Time.timeScale = paused ? 0f : previousTimeScale;
         if (playerMovement != null)
-            playerMovement.SetControlsLocked(paused);
+            playerMovement.SetInputPaused(paused);
 
         if (pausePanel != null)
             pausePanel.SetActive(paused);

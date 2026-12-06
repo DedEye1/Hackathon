@@ -39,12 +39,16 @@ public class Movement : MonoBehaviour
 
     private Rigidbody2D body;
     [SerializeField] private bool controlsLocked = true;
+    private bool inputPaused;
+
     private float jumpBufferRemaining;
     private bool wasSliding;
     private float lastSlopeAngle;
     private readonly RaycastHit2D[] groundSnapHits = new RaycastHit2D[8];
     private readonly RaycastHit2D[] groundProbeHits = new RaycastHit2D[8];
     private Quaternion visualRestRotation;
+
+    public bool IsJumpUnlocked => !controlsLocked;
 
     private void Awake()
     {
@@ -63,7 +67,7 @@ public class Movement : MonoBehaviour
 
     private void Update()
     {
-        if (controlsLocked)
+        if (controlsLocked || inputPaused)
             return;
 
         if (Input.GetKeyDown(KeyCode.Space)
@@ -74,6 +78,12 @@ public class Movement : MonoBehaviour
     public void SetControlsLocked(bool locked)
     {
         controlsLocked = locked;
+        jumpBufferRemaining = 0f;
+    }
+
+    public void SetInputPaused(bool paused)
+    {
+        inputPaused = paused;
         jumpBufferRemaining = 0f;
     }
 
